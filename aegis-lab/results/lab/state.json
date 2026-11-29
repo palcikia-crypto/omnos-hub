@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 2662,
- "llm_used": 6,
- "llm_day": "20261128",
- "last_plan_ts": 1795839868845,
+ "phase": "plan",
+ "steps": 2663,
+ "llm_used": 1,
+ "llm_day": "20261129",
+ "last_plan_ts": 1795910518185,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -40,7 +40,7 @@
  "ml_last_auc": 0.494,
  "patterns_seen_ts": "2026-11-27 18:03 UTC",
  "hunt_clean": 1,
- "last_escalation": "ml_shift",
+ "last_escalation": null,
  "deep_scan": {
   "ts": "2026-11-27 14:53 UTC",
   "days": 90,
