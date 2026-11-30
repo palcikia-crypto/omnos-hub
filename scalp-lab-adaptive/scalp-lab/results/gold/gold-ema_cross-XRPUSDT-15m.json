@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.78, "base_pf": 0.97, "neighbor_median_sharpe": -1.83, "n_neighbors": 4, "sharpe_half1": -1.53, "sharpe_half2": -2.04, "mc_p5_total": -1.8655, "folds": 22, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "XRPUSDT", "tf": "15m", "strategy": "ema_cross", "fee_mode": "taker"}
