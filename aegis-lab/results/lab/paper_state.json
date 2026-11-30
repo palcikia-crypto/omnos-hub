@@ -1,80 +1,11 @@
 {
- "equity": 962.9338684734716,
+ "equity": 960.6210546910687,
  "day_key": 20787,
  "day_start_equity": 964.8878210436017,
- "consec_losses": 2,
- "paused_until": 1795803854011,
+ "consec_losses": 0,
+ "paused_until": 1796083850539,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SNDKUSDT-1796079899553",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 89.8,
-   "dist": 0.51,
-   "rr": 1.5,
-   "tp": 89.035,
-   "sl": 90.31,
-   "qty": 1.7730000000000001,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796079899553,
-   "expires_ts": 1796080799553,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 89.8,
-    "ema_fast": 89.328,
-    "ema_slow": 89.160173,
-    "momentum": 0.64,
-    "vol_spike": 4.763,
-    "atr15": 0.728571,
-    "rsi14": 83.08,
-    "bb_z": 2.907,
-    "don_hi": 91.53,
-    "don_lo": 88.62,
-    "adx15": null,
-    "atr_pct": 0.789,
-    "ts": 1796079780000
-   }
-  },
-  {
-   "id": "NVDAUSDT-1796079899553",
-   "symbol": "NVDAUSDT",
-   "side": "short",
-   "entry": 152.39,
-   "dist": 0.5695,
-   "rr": 1.5,
-   "tp": 151.53575,
-   "sl": 152.9595,
-   "qty": 1.5130000000000001,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796079899553,
-   "expires_ts": 1796080799553,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 152.39,
-    "ema_fast": 152.033556,
-    "ema_slow": 151.861861,
-    "momentum": 0.52,
-    "vol_spike": 5.812,
-    "atr15": 0.813571,
-    "rsi14": 80.17,
-    "bb_z": 2.655,
-    "don_hi": 153.68,
-    "don_lo": 150.05,
-    "adx15": null,
-    "atr_pct": 0.789,
-    "ts": 1796079780000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 41,
@@ -92,8 +23,8 @@
    "blocked": 25
   },
   "mean_reversion|range": {
-   "n": 57,
-   "ewma": -0.3177,
+   "n": 59,
+   "ewma": -0.5511,
    "blocked": 1
   },
   "trend_follow|trend_down": {
@@ -106,10 +37,10 @@
   }
  },
  "stats": {
-  "trades": 140,
+  "trades": 142,
   "wins": 51,
-  "losses": 89,
-  "pnl": -37.066131526529205
+  "losses": 91,
+  "pnl": -39.37894530893221
  },
- "updated": 1796079899553
+ "updated": 1796080250539
 }
