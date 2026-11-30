@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -4.12, "base_pf": 0.946, "neighbor_median_sharpe": -4.51, "n_neighbors": 6, "sharpe_half1": -2.77, "sharpe_half2": -5.65, "mc_p5_total": -1.1491, "folds": 32, "params": {"h": 15, "n_streak": 3, "vz": 3.0}, "kind": "gold", "symbol": "ADAUSDT", "tf": "1m", "strategy": "streak_vol", "fee_mode": "maker"}

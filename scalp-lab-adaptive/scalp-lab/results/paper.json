@@ -1,6 +1,6 @@
 {
  "capital_start": 1000.0,
- "equity": 896.8123831658646,
+ "equity": 899.5978530017605,
  "positions": {},
  "closed": [
   {
@@ -2972,17 +2972,107 @@
    "closed_ts": "2026-11-30 09:00:00",
    "fee_mode": "maker",
    "reason": "flat signal"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 3.016,
+   "exit": 2.972,
+   "pnl_pct": 0.9934,
+   "pnl_raw_pct": 1.4089,
+   "weight": 0.70512,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-11-30 10:15:00",
+   "closed_ts": "2026-11-30 11:50:00",
+   "fee_mode": "maker",
+   "reason": "signal flip"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "long",
+   "entry": 2.972,
+   "exit": 2.99,
+   "pnl_pct": 0.3918,
+   "pnl_raw_pct": 0.5557,
+   "weight": 0.70512,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-11-30 11:50:00",
+   "closed_ts": "2026-11-30 13:00:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "long",
+   "entry": 2.951,
+   "exit": 2.957,
+   "pnl_pct": 0.1081,
+   "pnl_raw_pct": 0.1533,
+   "weight": 0.70512,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-11-30 13:50:00",
+   "closed_ts": "2026-11-30 16:40:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 3.005,
+   "exit": 2.961,
+   "pnl_pct": 0.9972,
+   "pnl_raw_pct": 1.4142,
+   "weight": 0.70512,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-11-30 17:15:00",
+   "closed_ts": "2026-11-30 18:35:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 3.006,
+   "exit": 3.096,
+   "pnl_pct": -2.1464,
+   "pnl_raw_pct": -3.044,
+   "weight": 0.70512,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-11-30 22:00:00",
+   "closed_ts": "2026-11-30 23:05:00",
+   "fee_mode": "maker",
+   "reason": "stop loss"
   }
  ],
- "updated": "2026-11-30T10:12:56Z",
- "runs": 55,
+ "updated": "2026-11-30T23:34:52Z",
+ "runs": 56,
  "alloc": {
   "bollinger_reversion-NEARUSDT-5m": {
-   "weight": 1.06,
+   "weight": 1.13,
    "mode": "live",
-   "reason": "стабильный плюс (wr 80%, +1.3%) — размер повышен",
-   "recent_pnl": 1.28,
-   "recent_wr": 80.0,
+   "reason": "стабильный плюс (wr 90%, +2.6%) — размер повышен",
+   "recent_pnl": 2.65,
+   "recent_wr": 90.0,
    "loss_streak": 0,
    "n_recent": 10
   },
@@ -2997,12 +3087,12 @@
   }
  },
  "brain_fit": {
-  "bollinger_reversion-NEARUSDT-5m": 1.3,
+  "bollinger_reversion-NEARUSDT-5m": 1.04,
   "wick_vol-OPUSDT-15m": 1.3
  },
  "seen": {
-  "bollinger_reversion-NEARUSDT-5m": "2026-11-30 10:05:00",
-  "wick_vol-OPUSDT-15m": "2026-11-30 09:45:00"
+  "bollinger_reversion-NEARUSDT-5m": "2026-11-30 23:25:00",
+  "wick_vol-OPUSDT-15m": "2026-11-30 23:15:00"
  },
  "tops": [
   {
@@ -3016,14 +3106,14 @@
    },
    "fee_mode": "maker",
    "gold": false,
-   "oos_sharpe": 1.67,
-   "score": 1.67,
-   "signal": 0.0,
-   "weight": 0.827,
-   "fit": 1.3,
+   "oos_sharpe": 1.84,
+   "score": 1.84,
+   "signal": -1.0,
+   "weight": 0.705,
+   "fit": 1.04,
    "mode": "live",
-   "sig_last": "2026-11-30 08:55:00",
-   "sig_pct": 63.72
+   "sig_last": "2026-11-30 23:25:00",
+   "sig_pct": 63.87
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -3032,37 +3122,37 @@
    "tf": "15m",
    "params": {
     "h": 15,
-    "vz": 2.0,
-    "w": 0.5
+    "vz": 3.0,
+    "w": 0.4
    },
    "fee_mode": "maker",
    "gold": false,
-   "oos_sharpe": 1.26,
-   "score": 1.26,
+   "oos_sharpe": 2.31,
+   "score": 1.8,
    "signal": 0.0,
    "weight": 0.866,
    "fit": 1.3,
    "mode": "live",
    "sig_last": "2026-11-29 02:45:00",
-   "sig_pct": 16.68
+   "sig_pct": 8.69
   }
  ],
  "stats": {
-  "n_trades": 165,
-  "wins": 104,
-  "winrate": 63.0,
-  "equity": 896.81,
-  "pnl_pct": -10.32,
+  "n_trades": 170,
+  "wins": 108,
+  "winrate": 63.5,
+  "equity": 899.6,
+  "pnl_pct": -10.04,
   "open": 0,
   "shadow_trades": 0,
   "shadow_open": 0
  },
  "filter_stats": {
   "total": 1680,
-  "low_trades": 223,
+  "low_trades": 224,
   "low_folds": 0,
-  "low_pf": 1368,
-  "low_t": 87,
+  "low_pf": 1370,
+  "low_t": 84,
   "no_params": 0,
   "admitted": 2
  },
@@ -3118,26 +3208,6 @@
    "reason": "low_trades"
   },
   {
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "sharpe": 1.84,
-   "t": 1.22,
-   "pf": 1.011,
-   "stability": 0.34,
-   "reason": "low_t"
-  },
-  {
-   "strategy": "bb_regime",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "sharpe": 1.67,
-   "t": 1.11,
-   "pf": 1.01,
-   "stability": 0.25,
-   "reason": "low_t"
-  },
-  {
    "strategy": "spike_revert",
    "symbol": "PEPEUSDT",
    "tf": "1m",
@@ -3186,18 +3256,38 @@
    "pf": 1.281,
    "stability": 0.38,
    "reason": "low_trades"
+  },
+  {
+   "strategy": "spike_bb",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "sharpe": 1.52,
+   "t": 1.0,
+   "pf": 1.085,
+   "stability": 0.31,
+   "reason": "low_trades"
+  },
+  {
+   "strategy": "crash_revert",
+   "symbol": "ARBUSDT",
+   "tf": "5m",
+   "sharpe": 1.48,
+   "t": 1.4,
+   "pf": 1.13,
+   "stability": 0.19,
+   "reason": "low_trades"
   }
  ],
  "reality": {
   "mult": 0.6,
-  "dd_pct": 11.41,
+  "dd_pct": 10.32,
   "alerts": [
-   "Просадка 11.4% от пика: глобальный размер x0.6"
+   "Просадка 10.3% от пика: глобальный размер x0.6"
   ]
  },
  "cooldown": {
   "bb_maker-NEARUSDT-1m": "2026-11-22 10:57:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-11-27 16:45:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-01 01:05:00",
   "spike_bb-BNBUSDT-5m": "2026-11-20 20:45:00"
  }
 }

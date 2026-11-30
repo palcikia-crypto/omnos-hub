@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.41, "base_pf": 0.942, "neighbor_median_sharpe": -1.67, "n_neighbors": 4, "sharpe_half1": -0.16, "sharpe_half2": -2.83, "mc_p5_total": -0.7551, "folds": 22, "params": {"h": 15, "vz": 3.0}, "kind": "gold", "symbol": "SOLUSDT", "tf": "15m", "strategy": "vol_pop", "fee_mode": "taker"}
