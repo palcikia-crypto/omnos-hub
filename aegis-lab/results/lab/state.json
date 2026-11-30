@@ -1,9 +1,9 @@
 {
- "phase": "cooldown",
- "steps": 2869,
- "llm_used": 2,
+ "phase": "plan",
+ "steps": 2870,
+ "llm_used": 3,
  "llm_day": "20261130",
- "last_plan_ts": 1796000784722,
+ "last_plan_ts": 1796003616021,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
