@@ -1,45 +1,11 @@
 {
- "equity": 960.8207671314552,
+ "equity": 958.5142268033716,
  "day_key": 20788,
  "day_start_equity": 960.6210546910687,
- "consec_losses": 2,
- "paused_until": 1796083850539,
+ "consec_losses": 0,
+ "paused_until": 1796161495696,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOXLUSDT-1796157194792",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 46.34,
-   "dist": 0.3515,
-   "rr": 1.5,
-   "tp": 46.86725,
-   "sl": 45.9885,
-   "qty": 2.636,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796157194792,
-   "expires_ts": 1796158094792,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 46.34,
-    "ema_fast": 46.160444,
-    "ema_slow": 46.034805,
-    "momentum": 0.36,
-    "vol_spike": 2.281,
-    "atr15": 0.502143,
-    "rsi14": 64.66,
-    "bb_z": 2.066,
-    "don_hi": 46.33,
-    "don_lo": 43.07,
-    "adx15": null,
-    "atr_pct": 0.632,
-    "ts": 1796157120000
-   }
-  },
   {
    "id": "SNDKUSDT-1796157194792",
    "symbol": "SNDKUSDT",
@@ -73,46 +39,12 @@
     "atr_pct": 0.316,
     "ts": 1796157120000
    }
-  },
-  {
-   "id": "NVDAUSDT-1796157194792",
-   "symbol": "NVDAUSDT",
-   "side": "long",
-   "entry": 157.89,
-   "dist": 0.5045,
-   "rr": 1.5,
-   "tp": 158.64675,
-   "sl": 157.3855,
-   "qty": 1.668,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796157194792,
-   "expires_ts": 1796158094792,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 157.89,
-    "ema_fast": 157.570889,
-    "ema_slow": 157.443247,
-    "momentum": 0.45,
-    "vol_spike": 28.669,
-    "atr15": 0.720714,
-    "rsi14": 72.27,
-    "bb_z": 2.452,
-    "don_hi": 159.33,
-    "don_lo": 155.76,
-    "adx15": null,
-    "atr_pct": 0.684,
-    "ts": 1796157120000
-   }
   }
  ],
  "adapt": {
   "baseline|range": {
-   "n": 47,
-   "ewma": -0.2869,
+   "n": 49,
+   "ewma": -0.5286,
    "blocked": 3
   },
   "baseline|volatile": {
@@ -140,10 +72,10 @@
   }
  },
  "stats": {
-  "trades": 149,
+  "trades": 151,
   "wins": 54,
-  "losses": 95,
-  "pnl": -39.17923286854559
+  "losses": 97,
+  "pnl": -41.485773196629204
  },
- "updated": 1796157554022
+ "updated": 1796157895696
 }
