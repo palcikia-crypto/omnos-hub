@@ -1,14 +1,14 @@
 {
  "summary": {
-  "updated": "2026-12-01 10:44 UTC",
-  "trades": 78,
-  "recorded_total": -28.076,
-  "real_total": -26.671,
-  "realism_bias": 1.405,
-  "avg_bias": 0.018,
+  "updated": "2026-12-01 10:49 UTC",
+  "trades": 90,
+  "recorded_total": -32.29,
+  "real_total": -31.221,
+  "realism_bias": 1.07,
+  "avg_bias": 0.012,
   "ambiguous": 0,
   "kind_mismatch": 2,
-  "errors": 83
+  "errors": 0
  },
  "trades": [
   {
@@ -944,6 +944,150 @@
    "kind_real": "timeout",
    "pnl_recorded": 0.09,
    "pnl_real": -0.0256,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1796099031772",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-01 04:23",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -1.0243,
+   "pnl_real": -1.0378,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796028577334",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "opened": "11-30 08:49",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.0858,
+   "pnl_real": -1.0694,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1795149125459",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "opened": "11-20 04:32",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.1823,
+   "pnl_real": -0.1173,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1795149125459",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "11-20 04:32",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.124,
+   "pnl_real": -0.0998,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1795147960417",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "11-20 04:12",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.4914,
+   "pnl_real": 0.4342,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1795147602123",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "opened": "11-20 04:06",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.0191,
+   "pnl_real": 0.0177,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1795147602123",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "11-20 04:06",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.1311,
+   "pnl_real": 0.1225,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1795146533849",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "opened": "11-20 03:48",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.736,
+   "pnl_real": -0.736,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1795145509695",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "opened": "11-20 03:31",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.1712,
+   "pnl_real": 0.2692,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1795143382794",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "opened": "11-20 02:56",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.3865,
+   "pnl_real": -0.4801,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1795143382794",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "opened": "11-20 02:56",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.7644,
+   "pnl_real": -0.9461,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1795143382794",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "opened": "11-20 02:56",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.7239,
+   "pnl_real": -0.907,
    "ambiguous": false,
    "match": true
   }
