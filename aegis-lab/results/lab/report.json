@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-01 04:13 UTC",
+ "ts": "2026-12-01 04:19 UTC",
  "phase": "deep_scan",
- "steps": 3149,
+ "steps": 3150,
  "llm_used_today": 5,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -39,7 +39,7 @@
   "active_pack": null
  },
  "paper_realcheck": {
-  "updated": "2026-12-01 04:12 UTC",
+  "updated": "2026-12-01 04:18 UTC",
   "trades": 12,
   "real_total": -6.547,
   "recorded_total": -6.122,
