@@ -1,50 +1,15 @@
 {
- "equity": 961.5439072371296,
+ "equity": 960.8207671314552,
  "day_key": 20788,
  "day_start_equity": 960.6210546910687,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796083850539,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "NVDAUSDT-1796155728445",
-   "symbol": "NVDAUSDT",
-   "side": "short",
-   "entry": 157.32,
-   "dist": 0.5145,
-   "rr": 1.5,
-   "tp": 156.54825,
-   "sl": 157.8345,
-   "qty": 1.6420000000000001,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796155728445,
-   "expires_ts": 1796156628445,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 157.32,
-    "ema_fast": 157.518222,
-    "ema_slow": 157.56329,
-    "momentum": -0.34,
-    "vol_spike": 3.928,
-    "atr15": 0.735,
-    "rsi14": 37.68,
-    "bb_z": -1.998,
-    "don_hi": 159.33,
-    "don_lo": 155.76,
-    "adx15": null,
-    "atr_pct": 0.211,
-    "ts": 1796155620000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 46,
-   "ewma": -0.2099,
+   "n": 47,
+   "ewma": -0.2869,
    "blocked": 3
   },
   "baseline|volatile": {
@@ -72,10 +37,10 @@
   }
  },
  "stats": {
-  "trades": 148,
+  "trades": 149,
   "wins": 54,
-  "losses": 94,
-  "pnl": -38.456092762871236
+  "losses": 95,
+  "pnl": -39.17923286854559
  },
- "updated": 1796156450131
+ "updated": 1796156823960
 }
