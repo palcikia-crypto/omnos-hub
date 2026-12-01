@@ -5,12 +5,47 @@
  "consec_losses": 0,
  "paused_until": 1796083850539,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOXLUSDT-1796085112655",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 39.7,
+   "dist": 0.33,
+   "rr": 1.5,
+   "tp": 39.205,
+   "sl": 40.03,
+   "qty": 2.826,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796085112655,
+   "expires_ts": 1796086012655,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 39.7,
+    "ema_fast": 39.819111,
+    "ema_slow": 40.087446,
+    "momentum": -0.43,
+    "vol_spike": 4.124,
+    "atr15": 0.471429,
+    "rsi14": 26.4,
+    "bb_z": -1.287,
+    "don_hi": 40.9,
+    "don_lo": 39.0,
+    "adx15": null,
+    "atr_pct": 0.263,
+    "ts": 1796085000000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 41,
    "ewma": -0.4467,
-   "blocked": 38
+   "blocked": 1
   },
   "baseline|volatile": {
    "n": 29,
@@ -42,5 +77,5 @@
   "losses": 91,
   "pnl": -39.37894530893221
  },
- "updated": 1796084769444
+ "updated": 1796085112655
 }
