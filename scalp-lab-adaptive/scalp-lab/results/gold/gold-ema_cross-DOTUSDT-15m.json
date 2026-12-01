@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.48, "base_pf": 0.977, "neighbor_median_sharpe": -1.43, "n_neighbors": 4, "sharpe_half1": -2.95, "sharpe_half2": -0.01, "mc_p5_total": -2.2794, "folds": 20, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "DOTUSDT", "tf": "15m", "strategy": "ema_cross", "fee_mode": "taker"}

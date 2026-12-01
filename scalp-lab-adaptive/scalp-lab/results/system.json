@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30T23:34:43Z",
+ "updated": "2026-12-01T13:29:20Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 3705,
-  "done": 3345,
+  "total": 3723,
+  "done": 3363,
   "pending": 0,
   "errors": 360,
   "progress_pct": 90.3
  },
  "gold": {
-  "checked": 858,
-  "passed": 22,
+  "checked": 876,
+  "passed": 23,
   "passed_list": [
    {
     "key": "streak_vol-LTCUSDT-15m",
@@ -81,6 +81,10 @@
     "sharpe": 1.36
    },
    {
+    "key": "flow_fade-FILUSDT-1m",
+    "sharpe": 1.05
+   },
+   {
     "key": "streak_vol-SUIUSDT-15m",
     "sharpe": 1.9
    },
@@ -104,17 +108,16 @@
  },
  "brain": {
   "regimes": {
-   "calm": 1,
-   "range": 1
+   "range": 2
   },
   "learned": {
-   "meanrev:range": 0.115,
+   "meanrev:range": 0.105,
    "meanrev:calm": 0.108,
    "meanrev:spike": -0.009,
    "trend:trend": 0.069,
    "trend:range": 0.069,
    "meanrev:trend": 0.137,
-   "meanrev:chop": 0.02
+   "meanrev:chop": 0.107
   },
   "confidence_pct": {
    "meanrev:range": 100,
@@ -128,24 +131,24 @@
  },
  "reality": {
   "mult": 0.6,
-  "drawdown_pct": 10.32,
+  "drawdown_pct": 10.04,
   "alerts": [
-   "Просадка 10.3% от пика: глобальный размер x0.6"
+   "Просадка 10.0% от пика: глобальный размер x0.6"
   ]
  },
  "paper": {
-  "equity": 896.81,
-  "pnl_pct": -10.32,
-  "winrate": 63.0,
-  "n_trades": 165,
+  "equity": 899.6,
+  "pnl_pct": -10.04,
+  "winrate": 63.5,
+  "n_trades": 170,
   "open": 0,
   "portfolio": [
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.827,
-    "fit": 1.3,
+    "weight": 0.705,
+    "fit": 1.04,
     "gold": false,
-    "signal": 0.0
+    "signal": -1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
