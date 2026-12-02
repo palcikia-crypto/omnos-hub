@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -2.4, "base_pf": 0.983, "neighbor_median_sharpe": -2.36, "n_neighbors": 8, "sharpe_half1": -2.4, "sharpe_half2": -2.42, "mc_p5_total": -0.6943, "folds": 32, "params": {"h": 60, "k": 2.0, "n": 100, "vz": 3.0}, "kind": "gold", "symbol": "BTCUSDT", "tf": "1m", "strategy": "bb_vol", "fee_mode": "maker"}

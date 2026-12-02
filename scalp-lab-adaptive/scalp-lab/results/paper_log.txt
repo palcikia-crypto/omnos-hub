@@ -1,2 +1,2 @@
-paper: STOP LOSS bollinger_reversion-NEARUSDT-5m -2.72%
-paper: equity 883.02, trades 173, open 1, shadow 0
+paper: STOP LOSS bollinger_reversion-NEARUSDT-5m -2.93%
+paper: equity 901.70, trades 179, open 1, shadow 0
