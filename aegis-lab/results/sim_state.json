@@ -1,68 +1,137 @@
 {
- "equity": 855.7595235345915,
- "day_key": 20788,
- "day_start_equity": 862.298198881701,
- "consec_losses": 5,
- "paused_until": 1796097360000,
+ "equity": 867.4553186008851,
+ "day_key": 20790,
+ "day_start_equity": 866.2650975301751,
+ "consec_losses": 0,
+ "paused_until": 1796167260000,
  "halted_until": 0,
- "positions": [],
- "adapt": {
-  "baseline|trend_down": {
-   "n": 140,
-   "ewma": -0.5133,
-   "blocked": 38
+ "positions": [
+  {
+   "id": "NVDAUSDT-1796294160000",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "entry": 149.38,
+   "dist": 0.643429,
+   "rr": 1.5,
+   "tp": 148.414857,
+   "sl": 150.023429,
+   "qty": 1.364,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796294160000,
+   "expires_ts": 1796295060000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 149.38,
+    "ema_fast": 149.556889,
+    "ema_slow": 149.699048,
+    "momentum": -0.63,
+    "vol_spike": 2.954,
+    "atr15": 0.804286,
+    "rsi14": 27.21,
+    "bb_z": -1.498,
+    "don_hi": 152.77,
+    "don_lo": 148.44,
+    "adx15": 27.11,
+    "atr_pct": 0.681,
+    "ts": 1796294160000
+   }
   },
-  "breakout|trend_up": {
-   "n": 11,
-   "ewma": -0.4798,
+  {
+   "id": "BTCUSDT-1796294460000",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "entry": 53084.0,
+   "dist": 638.805714,
+   "rr": 1.5,
+   "tp": 52125.791429,
+   "sl": 53722.805714,
+   "qty": 0.001,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796294460000,
+   "expires_ts": 1796295360000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 53084.0,
+    "ema_fast": 53145.395556,
+    "ema_slow": 53395.160173,
+    "momentum": -409.8,
+    "vol_spike": 2.063,
+    "atr15": 798.507143,
+    "rsi14": 29.32,
+    "bb_z": -1.181,
+    "don_hi": 57850.0,
+    "don_lo": 52037.2,
+    "adx15": 65.74,
+    "atr_pct": 0.894,
+    "ts": 1796294400000
+   }
+  }
+ ],
+ "adapt": {
+  "baseline|trend_up": {
+   "n": 60,
+   "ewma": -0.5288,
    "blocked": 25
   },
-  "baseline|volatile": {
-   "n": 20,
-   "ewma": -0.4197,
-   "blocked": 31
+  "trend_follow|trend_up": {
+   "n": 110,
+   "ewma": -0.502,
+   "blocked": 38
   },
-  "breakout|volatile": {
-   "n": 54,
-   "ewma": -0.4722,
-   "blocked": 1
-  },
-  "baseline|trend_up": {
-   "n": 83,
-   "ewma": -0.381,
-   "blocked": 19
-  },
-  "mean_reversion|range": {
-   "n": 32,
-   "ewma": -0.4441,
-   "blocked": 16
-  },
-  "baseline|range": {
-   "n": 150,
-   "ewma": -0.4816,
-   "blocked": 2
+  "baseline|trend_down": {
+   "n": 72,
+   "ewma": -0.1806,
+   "blocked": 0
   },
   "trend_follow|trend_down": {
-   "n": 86,
-   "ewma": -0.6391,
-   "blocked": 26
+   "n": 116,
+   "ewma": -0.5998,
+   "blocked": 32
   },
-  "trend_follow|trend_up": {
-   "n": 154,
-   "ewma": -0.3921,
-   "blocked": 5
+  "baseline|range": {
+   "n": 144,
+   "ewma": -0.3744,
+   "blocked": 37
+  },
+  "baseline|volatile": {
+   "n": 29,
+   "ewma": -0.422,
+   "blocked": 36
+  },
+  "mean_reversion|range": {
+   "n": 16,
+   "ewma": -0.4586,
+   "blocked": 23
+  },
+  "breakout|volatile": {
+   "n": 36,
+   "ewma": -0.4159,
+   "blocked": 4
   },
   "breakout|trend_down": {
-   "n": 14,
-   "ewma": -0.4025,
-   "blocked": 18
+   "n": 22,
+   "ewma": -0.4707,
+   "blocked": 3
+  },
+  "breakout|trend_up": {
+   "n": 30,
+   "ewma": -0.3764,
+   "blocked": 26
   }
  },
  "stats": {
-  "trades": 744,
-  "wins": 264,
-  "losses": 480,
-  "pnl": -144.24047646540885
+  "trades": 635,
+  "wins": 220,
+  "losses": 415,
+  "pnl": -132.5446813991159
  },
- "updated": 1796156777216
+ "updated": 1796295277426
 }
