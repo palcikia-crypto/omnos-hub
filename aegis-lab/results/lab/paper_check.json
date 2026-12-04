@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-04 08:39 UTC",
-  "trades": 14,
-  "recorded_total": -7.803,
-  "real_total": -7.195,
-  "realism_bias": 0.608,
-  "avg_bias": 0.043,
+  "updated": "2026-12-04 08:45 UTC",
+  "trades": 16,
+  "recorded_total": -9.904,
+  "real_total": -8.624,
+  "realism_bias": 1.279,
+  "avg_bias": 0.08,
   "ambiguous": 0,
   "kind_mismatch": 0,
   "errors": 0
@@ -176,6 +176,30 @@
    "kind_real": "loss",
    "pnl_recorded": -1.185,
    "pnl_real": -0.6034,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796370863960",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "12-04 07:54",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -1.0091,
+   "pnl_real": -1.0091,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1796348150089",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "opened": "12-04 01:35",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.0912,
+   "pnl_real": -0.4198,
    "ambiguous": false,
    "match": true
   }
