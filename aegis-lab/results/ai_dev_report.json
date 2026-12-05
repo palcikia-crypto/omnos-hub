@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-05 03:35:32 UTC",
+ "ts": "2026-12-05 03:58:36 UTC",
  "ok": false,
- "latency_s": 0.1,
+ "latency_s": 0.0,
  "error": "no WAI_TOKEN/WAI_ACCOUNT"
 }
