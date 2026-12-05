@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3991,
- "llm_used": 3,
+ "phase": "plan",
+ "steps": 3992,
+ "llm_used": 4,
  "llm_day": "20261205",
- "last_plan_ts": 1796434321090,
+ "last_plan_ts": 1796437047576,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
