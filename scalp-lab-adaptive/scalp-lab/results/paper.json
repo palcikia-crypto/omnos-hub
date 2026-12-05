@@ -1,6 +1,6 @@
 {
  "capital_start": 1000.0,
- "equity": 858.881542582728,
+ "equity": 857.4454872075705,
  "positions": {},
  "closed": [
   {
@@ -3656,37 +3656,66 @@
    "closed_ts": "2026-12-05 12:15:00",
    "fee_mode": "maker",
    "reason": "stop loss"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 2.765,
+   "exit": 2.837,
+   "pnl_pct": -0.1672,
+   "pnl_raw_pct": -2.654,
+   "weight": 0.063,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-12-05 17:20:00",
+   "closed_ts": "2026-12-05 21:25:00",
+   "fee_mode": "maker",
+   "reason": "stop loss"
   }
  ],
- "updated": "2026-12-05T17:24:52Z",
- "runs": 64,
+ "updated": "2026-12-05T23:25:23Z",
+ "runs": 65,
  "alloc": {
   "bollinger_reversion-NEARUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-3.7%, 3 убытков подряд) — размер снижен",
-   "recent_pnl": -3.73,
+   "reason": "минусовая серия (-4.0%, 1 убытков подряд) — размер снижен",
+   "recent_pnl": -4.03,
    "recent_wr": 50.0,
-   "loss_streak": 3,
+   "loss_streak": 1,
    "n_recent": 10
   },
   "wick_vol-OPUSDT-15m": {
-   "weight": 1.26,
+   "weight": 1.19,
    "mode": "live",
-   "reason": "стабильный плюс (wr 80%, +5.3%) — размер повышен",
-   "recent_pnl": 5.25,
+   "reason": "стабильный плюс (wr 80%, +3.7%) — размер повышен",
+   "recent_pnl": 3.7,
    "recent_wr": 80.0,
-   "loss_streak": 0,
+   "loss_streak": 1,
    "n_recent": 10
+  },
+  "spike_bb-BNBUSDT-5m": {
+   "weight": 0.5,
+   "mode": "live",
+   "reason": "минусовая серия (-2.4%, 2 убытков подряд) — размер снижен",
+   "recent_pnl": -2.41,
+   "recent_wr": 0.0,
+   "loss_streak": 2,
+   "n_recent": 2
   }
  },
  "brain_fit": {
   "bollinger_reversion-NEARUSDT-5m": 0.42,
-  "wick_vol-OPUSDT-15m": 0.96
+  "wick_vol-OPUSDT-15m": 0.42,
+  "spike_bb-BNBUSDT-5m": 0.875
  },
  "seen": {
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-05 17:15:00",
-  "wick_vol-OPUSDT-15m": "2026-12-05 17:00:00"
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-05 23:20:00",
+  "wick_vol-OPUSDT-15m": "2026-12-05 23:00:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-05 23:20:00"
  },
  "tops": [
   {
@@ -3706,8 +3735,8 @@
    "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-05 14:00:00",
-   "sig_pct": 62.23
+   "sig_last": "2026-12-05 23:10:00",
+   "sig_pct": 61.59
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -3716,51 +3745,63 @@
    "tf": "15m",
    "params": {
     "h": 15,
-    "vz": 3.0,
-    "w": 0.4
+    "vz": 2.0,
+    "w": 0.5
    },
    "fee_mode": "maker",
    "gold": false,
-   "oos_sharpe": 1.75,
-   "score": 1.14,
+   "oos_sharpe": 1.26,
+   "score": 1.26,
    "signal": 0.0,
-   "weight": 0.363,
-   "fit": 0.96,
+   "weight": 0.15,
+   "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-05 14:15:00",
-   "sig_pct": 13.64
+   "sig_last": "2026-12-05 16:45:00",
+   "sig_pct": 16.42
+  },
+  {
+   "key": "spike_bb-BNBUSDT-5m",
+   "strategy": "spike_bb",
+   "symbol": "BNBUSDT",
+   "tf": "5m",
+   "params": {
+    "h": 60,
+    "k": 2.5,
+    "pct": 0.01,
+    "vz": 2.0
+   },
+   "fee_mode": "maker",
+   "gold": false,
+   "oos_sharpe": 1.03,
+   "score": 0.88,
+   "signal": 0.0,
+   "weight": 0.131,
+   "fit": 0.875,
+   "mode": "live",
+   "sig_last": "2026-12-05 15:30:00",
+   "sig_pct": 15.29
   }
  ],
  "stats": {
-  "n_trades": 203,
+  "n_trades": 204,
   "wins": 126,
-  "winrate": 62.1,
-  "equity": 858.88,
-  "pnl_pct": -14.11,
+  "winrate": 61.8,
+  "equity": 857.45,
+  "pnl_pct": -14.26,
   "open": 0,
   "shadow_trades": 0,
   "shadow_open": 0
  },
  "filter_stats": {
   "total": 1680,
-  "low_trades": 223,
+  "low_trades": 221,
   "low_folds": 0,
   "low_pf": 1369,
-  "low_t": 86,
+  "low_t": 87,
   "no_params": 0,
-  "admitted": 2
+  "admitted": 3
  },
  "candidates": [
-  {
-   "strategy": "crash_revert",
-   "symbol": "PEPEUSDT",
-   "tf": "15m",
-   "sharpe": 2.26,
-   "t": 2.08,
-   "pf": 1.12,
-   "stability": 0.23,
-   "reason": "low_trades"
-  },
   {
    "strategy": "spike_revert",
    "symbol": "FILUSDT",
@@ -3769,16 +3810,6 @@
    "t": 1.45,
    "pf": 1.135,
    "stability": 0.31,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "spike_bb",
-   "symbol": "BNBUSDT",
-   "tf": "5m",
-   "sharpe": 1.88,
-   "t": 1.78,
-   "pf": 1.181,
-   "stability": 0.32,
    "reason": "low_trades"
   },
   {
@@ -3870,18 +3901,38 @@
    "pf": 1.085,
    "stability": 0.31,
    "reason": "low_trades"
+  },
+  {
+   "strategy": "crash_revert",
+   "symbol": "ARBUSDT",
+   "tf": "5m",
+   "sharpe": 1.48,
+   "t": 1.4,
+   "pf": 1.13,
+   "stability": 0.19,
+   "reason": "low_trades"
+  },
+  {
+   "strategy": "crash_revert",
+   "symbol": "APTUSDT",
+   "tf": "5m",
+   "sharpe": 1.47,
+   "t": 1.4,
+   "pf": 1.11,
+   "stability": 0.23,
+   "reason": "low_trades"
   }
  ],
  "reality": {
   "mult": 0.3,
-  "dd_pct": 12.17,
+  "dd_pct": 14.11,
   "alerts": [
-   "ПРОСАДКА 12.2% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
   ]
  },
  "cooldown": {
   "bb_maker-NEARUSDT-1m": "2026-11-22 10:57:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-05 14:20:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-05 23:25:00",
   "spike_bb-BNBUSDT-5m": "2026-12-05 00:35:00",
   "wick_vol-OPUSDT-15m": "2026-12-05 15:15:00"
  }
