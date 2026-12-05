@@ -1,123 +1,123 @@
 {
- "updated": "2026-12-05T08:15:23Z",
+ "updated": "2026-12-05T17:24:44Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 3831,
-  "done": 3471,
+  "total": 3849,
+  "done": 3489,
   "pending": 0,
   "errors": 360,
   "progress_pct": 90.6
  },
  "gold": {
-  "checked": 984,
+  "checked": 1002,
   "passed": 23,
   "passed_list": [
    {
-    "key": "wick_vol-PEPEUSDT-15m",
-    "sharpe": 2.46
-   },
-   {
-    "key": "wick_vol-APTUSDT-15m",
-    "sharpe": 1.9
-   },
-   {
-    "key": "spike_revert-ARBUSDT-5m",
-    "sharpe": 1.36
-   },
-   {
-    "key": "ema_snap-APTUSDT-15m",
-    "sharpe": 1.77
-   },
-   {
-    "key": "spike_revert-XRPUSDT-15m",
-    "sharpe": 3.84
-   },
-   {
-    "key": "streak_vol-SOLUSDT-15m",
-    "sharpe": 1.28
-   },
-   {
-    "key": "streak_vol-ARBUSDT-15m",
-    "sharpe": 2.12
-   },
-   {
-    "key": "spike_revert-FILUSDT-15m",
-    "sharpe": 2.1
-   },
-   {
-    "key": "flow_fade-FILUSDT-1m",
-    "sharpe": 1.05
-   },
-   {
-    "key": "spike_follow-ADAUSDT-5m",
-    "sharpe": 1.33
-   },
-   {
-    "key": "ema_snap-ATOMUSDT-15m",
-    "sharpe": 2.02
-   },
-   {
-    "key": "spike_revert-SUIUSDT-15m",
-    "sharpe": 2.62
-   },
-   {
-    "key": "vwap_reversion-LTCUSDT-15m",
-    "sharpe": 1.97
-   },
-   {
-    "key": "crash_revert-DOGEUSDT-5m",
-    "sharpe": 1.81
+    "key": "streak_vol-LTCUSDT-15m",
+    "sharpe": 1.47
    },
    {
     "key": "ema_snap-DOGEUSDT-15m",
     "sharpe": 1.41
    },
    {
-    "key": "streak_vol-ETHUSDT-15m",
-    "sharpe": 1.45
+    "key": "streak_vol-ARBUSDT-15m",
+    "sharpe": 2.12
+   },
+   {
+    "key": "streak_vol-SOLUSDT-15m",
+    "sharpe": 1.28
    },
    {
     "key": "streak_vol-XRPUSDT-15m",
     "sharpe": 1.38
    },
    {
-    "key": "ema_snap-LTCUSDT-15m",
-    "sharpe": 1.54
-   },
-   {
-    "key": "flow_fade-LINKUSDT-15m",
-    "sharpe": 1.64
-   },
-   {
-    "key": "streak_vol-SUIUSDT-15m",
-    "sharpe": 1.9
-   },
-   {
-    "key": "bb_vol-APTUSDT-15m",
-    "sharpe": 2.21
+    "key": "ema_snap-APTUSDT-15m",
+    "sharpe": 1.77
    },
    {
     "key": "bollinger_reversion-ATOMUSDT-15m",
     "sharpe": 2.41
    },
    {
-    "key": "streak_vol-LTCUSDT-15m",
-    "sharpe": 1.47
+    "key": "bb_vol-APTUSDT-15m",
+    "sharpe": 2.21
+   },
+   {
+    "key": "streak_vol-ETHUSDT-15m",
+    "sharpe": 1.45
+   },
+   {
+    "key": "wick_vol-APTUSDT-15m",
+    "sharpe": 1.9
+   },
+   {
+    "key": "spike_follow-ADAUSDT-5m",
+    "sharpe": 1.33
+   },
+   {
+    "key": "crash_revert-DOGEUSDT-5m",
+    "sharpe": 1.81
+   },
+   {
+    "key": "vwap_reversion-LTCUSDT-15m",
+    "sharpe": 1.97
+   },
+   {
+    "key": "wick_vol-PEPEUSDT-15m",
+    "sharpe": 2.46
+   },
+   {
+    "key": "spike_revert-FILUSDT-15m",
+    "sharpe": 2.1
+   },
+   {
+    "key": "ema_snap-LTCUSDT-15m",
+    "sharpe": 1.54
+   },
+   {
+    "key": "spike_revert-ARBUSDT-5m",
+    "sharpe": 1.36
+   },
+   {
+    "key": "flow_fade-FILUSDT-1m",
+    "sharpe": 1.05
+   },
+   {
+    "key": "streak_vol-SUIUSDT-15m",
+    "sharpe": 1.9
+   },
+   {
+    "key": "ema_snap-ATOMUSDT-15m",
+    "sharpe": 2.02
+   },
+   {
+    "key": "flow_fade-LINKUSDT-15m",
+    "sharpe": 1.64
+   },
+   {
+    "key": "spike_revert-SUIUSDT-15m",
+    "sharpe": 2.62
+   },
+   {
+    "key": "spike_revert-XRPUSDT-15m",
+    "sharpe": 3.84
    }
   ]
  },
  "brain": {
   "regimes": {
-   "range": 2,
+   "trend": 1,
    "spike": 1
   },
   "learned": {
-   "meanrev:range": -0.205,
+   "meanrev:range": -0.189,
    "meanrev:calm": 0.108,
-   "meanrev:spike": 0.363,
+   "meanrev:spike": 0.581,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.011,
+   "meanrev:trend": -0.186,
    "meanrev:chop": 0.107
   },
   "confidence_pct": {
@@ -132,38 +132,31 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 12.42,
+  "drawdown_pct": 12.17,
   "alerts": [
-   "ПРОСАДКА 12.4% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 12.2% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 875.83,
-  "pnl_pct": -12.42,
-  "winrate": 62.6,
-  "n_trades": 198,
+  "equity": 878.33,
+  "pnl_pct": -12.17,
+  "winrate": 62.5,
+  "n_trades": 200,
   "open": 1,
   "portfolio": [
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.668,
-    "fit": 0.96,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
-    "signal": 1.0
+    "signal": -1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.714,
+    "weight": 0.346,
     "fit": 0.96,
     "gold": false,
-    "signal": 1.0
-   },
-   {
-    "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.288,
-    "fit": 0.96,
-    "gold": false,
-    "signal": 1.0
+    "signal": 0.0
    }
   ]
  },
