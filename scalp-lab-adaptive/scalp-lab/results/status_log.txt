@@ -1,1 +1,1 @@
-status: stage=исследование + золото pct=90.6 gold=23/966
+status: stage=исследование + золото pct=90.6 gold=23/984

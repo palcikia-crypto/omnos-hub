@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T00:29:44Z",
- "equity": 929.81,
+ "updated": "2026-12-05T08:15:23Z",
+ "equity": 875.83,
  "peak": 1000.0,
- "drawdown_pct": 7.02,
- "global_mult": 0.6,
+ "drawdown_pct": 12.42,
+ "global_mult": 0.3,
  "alerts": [
-  "Просадка 7.0% от пика: глобальный размер x0.6"
+  "ПРОСАДКА 12.4% от пика: глобальный размер x0.3"
  ],
  "actions": [
-  "risk_off_soft"
+  "risk_off_hard"
  ],
  "per_strategy": {
   "bb_maker-NEARUSDT-1m": {
@@ -17,13 +17,13 @@
    "bt_expect_pct": null
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "n_paper": 115,
-   "avg_paper_pct": 0.83,
+   "n_paper": 117,
+   "avg_paper_pct": -1.0,
    "bt_expect_pct": null
   },
   "wick_vol-OPUSDT-15m": {
-   "n_paper": 10,
-   "avg_paper_pct": 0.795,
+   "n_paper": 11,
+   "avg_paper_pct": 1.12,
    "bt_expect_pct": null
   }
  }

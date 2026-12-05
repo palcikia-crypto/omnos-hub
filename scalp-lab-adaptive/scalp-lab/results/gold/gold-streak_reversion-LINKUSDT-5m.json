@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.6, "base_pf": 0.984, "neighbor_median_sharpe": -1.9, "n_neighbors": 4, "sharpe_half1": -0.46, "sharpe_half2": -2.72, "mc_p5_total": -1.8336, "folds": 47, "params": {"h": 30, "n_streak": 4}, "kind": "gold", "symbol": "LINKUSDT", "tf": "5m", "strategy": "streak_reversion", "fee_mode": "maker"}

@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.15, "base_pf": 0.986, "neighbor_median_sharpe": -2.37, "n_neighbors": 4, "sharpe_half1": -0.47, "sharpe_half2": -1.76, "mc_p5_total": -0.5854, "folds": 31, "params": {"k": 3.0, "n": 20}, "kind": "gold", "symbol": "UNIUSDT", "tf": "1m", "strategy": "bollinger_reversion", "fee_mode": "maker"}
