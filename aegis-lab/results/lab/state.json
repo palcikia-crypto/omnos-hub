@@ -1,6 +1,6 @@
 {
  "phase": "deep_scan",
- "steps": 3986,
+ "steps": 3987,
  "llm_used": 3,
  "llm_day": "20261205",
  "last_plan_ts": 1796434321090,
