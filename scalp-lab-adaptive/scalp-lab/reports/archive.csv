@@ -1,10 +1,10 @@
 strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wave,verdict
-wick_vol,OPUSDT,15m,2.307,1.075,2.12,502,22,0.27,365,,passed
 spike_revert,FILUSDT,1m,2.191,1.135,1.45,98,32,0.31,180,,filtered
 spike_revert,SUIUSDT,1m,1.879,1.14,1.24,95,32,0.31,180,,filtered
 crash_revert,SUIUSDT,1m,1.848,1.437,1.22,14,32,0.44,180,,filtered
+bollinger_reversion,NEARUSDT,5m,1.844,1.025,1.75,2784,47,0.38,365,,passed
 bb_maker,NEARUSDT,1m,1.842,1.011,1.22,3659,32,0.34,180,,passed
-bollinger_reversion,NEARUSDT,5m,1.665,1.023,1.58,2860,47,0.38,365,,passed
+wick_vol,OPUSDT,15m,1.755,1.055,1.61,486,22,0.23,365,,passed
 spike_revert,PEPEUSDT,1m,1.628,1.067,1.08,125,32,0.28,180,,filtered
 spike_revert,DOTUSDT,1m,1.624,1.124,1.07,55,32,0.44,180,,filtered
 spike_bb,OPUSDT,1m,1.592,1.064,1.05,137,32,0.34,180,,filtered
