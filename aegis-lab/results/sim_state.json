@@ -1,68 +1,68 @@
 {
- "equity": 886.1706083786951,
+ "equity": 859.5433015280116,
  "day_key": 20793,
- "day_start_equity": 886.689365777209,
- "consec_losses": 1,
- "paused_until": 1796458020000,
+ "day_start_equity": 865.5324614320942,
+ "consec_losses": 0,
+ "paused_until": 1796583660000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "baseline|trend_up": {
-   "n": 85,
-   "ewma": -0.3602,
-   "blocked": 23
-  },
-  "trend_follow|trend_up": {
-   "n": 111,
-   "ewma": -0.5505,
-   "blocked": 12
-  },
-  "trend_follow|trend_down": {
-   "n": 41,
-   "ewma": -0.3904,
-   "blocked": 28
-  },
   "baseline|range": {
-   "n": 198,
-   "ewma": -0.3782,
-   "blocked": 3
-  },
-  "baseline|volatile": {
-   "n": 19,
-   "ewma": -0.4634,
-   "blocked": 27
-  },
-  "baseline|trend_down": {
-   "n": 126,
-   "ewma": -0.5239,
-   "blocked": 10
-  },
-  "mean_reversion|range": {
-   "n": 27,
-   "ewma": -0.4522,
-   "blocked": 18
-  },
-  "breakout|volatile": {
-   "n": 69,
-   "ewma": -0.4407,
+   "n": 192,
+   "ewma": -0.5533,
    "blocked": 6
   },
-  "breakout|trend_down": {
+  "baseline|volatile": {
+   "n": 46,
+   "ewma": -0.3735,
+   "blocked": 2
+  },
+  "baseline|trend_up": {
+   "n": 134,
+   "ewma": -0.5231,
+   "blocked": 4
+  },
+  "trend_follow|trend_up": {
+   "n": 136,
+   "ewma": -0.4079,
+   "blocked": 16
+  },
+  "baseline|trend_down": {
+   "n": 90,
+   "ewma": -0.4288,
+   "blocked": 1
+  },
+  "trend_follow|trend_down": {
+   "n": 78,
+   "ewma": -0.6552,
+   "blocked": 8
+  },
+  "mean_reversion|range": {
+   "n": 17,
+   "ewma": -0.5373,
+   "blocked": 1
+  },
+  "breakout|volatile": {
    "n": 36,
-   "ewma": -0.3867,
-   "blocked": 14
+   "ewma": -0.3662,
+   "blocked": 38
+  },
+  "breakout|trend_down": {
+   "n": 25,
+   "ewma": -0.4398,
+   "blocked": 11
   },
   "breakout|trend_up": {
-   "n": 31,
-   "ewma": -0.4949,
-   "blocked": 28
+   "n": 66,
+   "ewma": -0.3945,
+   "blocked": 23
   }
  },
  "stats": {
-  "trades": 743,
-  "wins": 297,
-  "losses": 446,
-  "pnl": -113.82939162130508
+  "trades": 820,
+  "wins": 305,
+  "losses": 515,
+  "pnl": -140.4566984719866
  },
- "updated": 1796557581310
+ "updated": 1796587197326
 }
