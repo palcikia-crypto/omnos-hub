@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-06 16:45 UTC",
+ "ts": "2026-12-06 23:02 UTC",
  "books": {
-  "NVDAUSDT": {
-   "symbol": "NVDAUSDT",
-   "bid": 140.22,
-   "ask": 140.23,
-   "spread_bps": 0.71,
-   "imbalance": -0.123,
-   "depth_bid_usd": 54600,
-   "depth_ask_usd": 69961,
-   "ts": 1796575517290
+  "SNDKUSDT": {
+   "symbol": "SNDKUSDT",
+   "bid": 103.49,
+   "ask": 103.5,
+   "spread_bps": 0.97,
+   "imbalance": -0.076,
+   "depth_bid_usd": 69853,
+   "depth_ask_usd": 81450,
+   "ts": 1796598179934
   }
  }
 }
