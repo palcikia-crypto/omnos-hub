@@ -1,6 +1,6 @@
 {
  "phase": "deep_scan",
- "steps": 4423,
+ "steps": 4424,
  "llm_used": 6,
  "llm_day": "20261206",
  "last_plan_ts": 1796557794661,
@@ -32,12 +32,12 @@
  "ckpts": 0,
  "pending": null,
  "triggers": {
-  "ml_shift": 1796557794570,
+  "ml_shift": 1796587388830,
   "hunt_sterile": 1796374584373,
   "ml_weak": 1795344474075
  },
- "ml_seen_ts": 1796557581868,
- "ml_last_auc": 0.49,
+ "ml_seen_ts": 1796587197916,
+ "ml_last_auc": 0.527,
  "patterns_seen_ts": "2026-12-05 07:48 UTC",
  "hunt_clean": 1,
  "last_escalation": "ml_shift",
