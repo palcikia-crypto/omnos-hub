@@ -20,7 +20,7 @@
   "breakout|volatile": {
    "n": 13,
    "ewma": -0.6833,
-   "blocked": 9
+   "blocked": 11
   },
   "mean_reversion|range": {
    "n": 60,
@@ -42,5 +42,5 @@
   "losses": 113,
   "pnl": -50.9498534214862
  },
- "updated": 1796560525498
+ "updated": 1796560879073
 }
