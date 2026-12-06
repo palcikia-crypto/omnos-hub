@@ -1,50 +1,15 @@
 {
- "equity": 949.2028702040557,
+ "equity": 949.0501465785145,
  "day_key": 20793,
  "day_start_equity": 949.2028702040557,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796504440726,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SNDKUSDT-1796530523916",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 104.13,
-   "dist": 0.434,
-   "rr": 1.5,
-   "tp": 104.781,
-   "sl": 103.696,
-   "qty": 2.0140000000000002,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796530523916,
-   "expires_ts": 1796531423916,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 104.13,
-    "ema_fast": 104.186,
-    "ema_slow": 104.091905,
-    "momentum": 0.09,
-    "vol_spike": 1.688,
-    "atr15": 0.62,
-    "rsi14": 56.6,
-    "bb_z": 0.259,
-    "don_hi": 105.24,
-    "don_lo": 102.57,
-    "adx15": null,
-    "atr_pct": 0.111,
-    "ts": 1796530440000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 65,
-   "ewma": -0.4663,
+   "n": 66,
+   "ewma": -0.4193,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -72,10 +37,10 @@
   }
  },
  "stats": {
-  "trades": 170,
+  "trades": 171,
   "wins": 58,
-  "losses": 112,
-  "pnl": -50.797129795945025
+  "losses": 113,
+  "pnl": -50.9498534214862
  },
- "updated": 1796531203937
+ "updated": 1796531562786
 }
