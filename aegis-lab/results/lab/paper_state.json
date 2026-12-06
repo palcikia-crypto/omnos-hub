@@ -10,7 +10,7 @@
   "baseline|range": {
    "n": 66,
    "ewma": -0.4193,
-   "blocked": 20
+   "blocked": 21
   },
   "baseline|volatile": {
    "n": 30,
@@ -42,5 +42,5 @@
   "losses": 113,
   "pnl": -50.9498534214862
  },
- "updated": 1796562269278
+ "updated": 1796562613545
 }
