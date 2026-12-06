@@ -1,6 +1,6 @@
 {
  "capital_start": 1000.0,
- "equity": 857.4454872075705,
+ "equity": 858.0422107635635,
  "positions": {},
  "closed": [
   {
@@ -3674,18 +3674,36 @@
    "closed_ts": "2026-12-05 21:25:00",
    "fee_mode": "maker",
    "reason": "stop loss"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 2.858,
+   "exit": 2.825,
+   "pnl_pct": 0.0696,
+   "pnl_raw_pct": 1.1047,
+   "weight": 0.063,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-12-06 03:25:00",
+   "closed_ts": "2026-12-06 04:05:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
- "updated": "2026-12-05T23:25:23Z",
- "runs": 65,
+ "updated": "2026-12-06T04:10:41Z",
+ "runs": 66,
  "alloc": {
   "bollinger_reversion-NEARUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-4.0%, 1 убытков подряд) — размер снижен",
-   "recent_pnl": -4.03,
-   "recent_wr": 50.0,
-   "loss_streak": 1,
+   "reason": "минусовая серия (-4.3%, 2 убытков подряд) — размер снижен",
+   "recent_pnl": -4.26,
+   "recent_wr": 40.0,
+   "loss_streak": 2,
    "n_recent": 10
   },
   "wick_vol-OPUSDT-15m": {
@@ -3710,12 +3728,12 @@
  "brain_fit": {
   "bollinger_reversion-NEARUSDT-5m": 0.42,
   "wick_vol-OPUSDT-15m": 0.42,
-  "spike_bb-BNBUSDT-5m": 0.875
+  "spike_bb-BNBUSDT-5m": 1.3
  },
  "seen": {
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-05 23:20:00",
-  "wick_vol-OPUSDT-15m": "2026-12-05 23:00:00",
-  "spike_bb-BNBUSDT-5m": "2026-12-05 23:20:00"
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-06 04:05:00",
+  "wick_vol-OPUSDT-15m": "2026-12-06 03:45:00",
+  "spike_bb-BNBUSDT-5m": "2026-12-06 04:05:00"
  },
  "tops": [
   {
@@ -3729,14 +3747,14 @@
    },
    "fee_mode": "maker",
    "gold": false,
-   "oos_sharpe": 1.67,
-   "score": 1.67,
+   "oos_sharpe": 1.84,
+   "score": 1.84,
    "signal": 0.0,
    "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-05 23:10:00",
-   "sig_pct": 61.59
+   "sig_last": "2026-12-06 04:00:00",
+   "sig_pct": 60.6
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -3745,19 +3763,19 @@
    "tf": "15m",
    "params": {
     "h": 15,
-    "vz": 2.0,
-    "w": 0.5
+    "vz": 3.0,
+    "w": 0.4
    },
    "fee_mode": "maker",
    "gold": false,
-   "oos_sharpe": 1.26,
-   "score": 1.26,
+   "oos_sharpe": 1.75,
+   "score": 1.14,
    "signal": 0.0,
    "weight": 0.15,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-05 16:45:00",
-   "sig_pct": 16.42
+   "sig_last": "2026-12-05 14:15:00",
+   "sig_pct": 13.64
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -3775,19 +3793,19 @@
    "oos_sharpe": 1.03,
    "score": 0.88,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.195,
+   "fit": 1.3,
    "mode": "live",
    "sig_last": "2026-12-05 15:30:00",
    "sig_pct": 15.29
   }
  ],
  "stats": {
-  "n_trades": 204,
-  "wins": 126,
-  "winrate": 61.8,
-  "equity": 857.45,
-  "pnl_pct": -14.26,
+  "n_trades": 205,
+  "wins": 127,
+  "winrate": 62.0,
+  "equity": 858.04,
+  "pnl_pct": -14.2,
   "open": 0,
   "shadow_trades": 0,
   "shadow_open": 0
@@ -3796,8 +3814,8 @@
   "total": 1680,
   "low_trades": 221,
   "low_folds": 0,
-  "low_pf": 1369,
-  "low_t": 87,
+  "low_pf": 1371,
+  "low_t": 85,
   "no_params": 0,
   "admitted": 3
  },
@@ -3831,16 +3849,6 @@
    "pf": 1.437,
    "stability": 0.44,
    "reason": "low_trades"
-  },
-  {
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "sharpe": 1.84,
-   "t": 1.22,
-   "pf": 1.011,
-   "stability": 0.34,
-   "reason": "low_t"
   },
   {
    "strategy": "spike_revert",
@@ -3921,13 +3929,23 @@
    "pf": 1.11,
    "stability": 0.23,
    "reason": "low_trades"
+  },
+  {
+   "strategy": "crash_revert",
+   "symbol": "BTCUSDT",
+   "tf": "1m",
+   "sharpe": 1.46,
+   "t": 0.97,
+   "pf": 1.95,
+   "stability": 1.0,
+   "reason": "low_trades"
   }
  ],
  "reality": {
   "mult": 0.3,
-  "dd_pct": 14.11,
+  "dd_pct": 14.26,
   "alerts": [
-   "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.3% от пика: глобальный размер x0.3"
   ]
  },
  "cooldown": {

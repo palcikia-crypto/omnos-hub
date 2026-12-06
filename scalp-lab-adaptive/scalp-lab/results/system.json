@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T23:25:07Z",
+ "updated": "2026-12-06T04:10:25Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 3867,
-  "done": 3507,
+  "total": 3885,
+  "done": 3525,
   "pending": 0,
   "errors": 360,
   "progress_pct": 90.7
  },
  "gold": {
-  "checked": 1020,
+  "checked": 1038,
   "passed": 23,
   "passed_list": [
    {
@@ -108,15 +108,16 @@
  },
  "brain": {
   "regimes": {
-   "trend": 2
+   "trend": 2,
+   "calm": 1
   },
   "learned": {
-   "meanrev:range": -0.189,
-   "meanrev:calm": 0.108,
+   "meanrev:range": -0.224,
+   "meanrev:calm": 0.058,
    "meanrev:spike": 0.656,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.155,
+   "meanrev:trend": -0.151,
    "meanrev:chop": 0.107
   },
   "confidence_pct": {
@@ -131,16 +132,16 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 14.11,
+  "drawdown_pct": 14.26,
   "alerts": [
-   "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.3% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 858.88,
-  "pnl_pct": -14.11,
-  "winrate": 62.1,
-  "n_trades": 203,
+  "equity": 857.45,
+  "pnl_pct": -14.26,
+  "winrate": 61.8,
+  "n_trades": 204,
   "open": 0,
   "portfolio": [
    {
@@ -152,8 +153,15 @@
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.363,
-    "fit": 0.96,
+    "weight": 0.15,
+    "fit": 0.42,
+    "gold": false,
+    "signal": 0.0
+   },
+   {
+    "key": "spike_bb-BNBUSDT-5m",
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": 0.0
    }
