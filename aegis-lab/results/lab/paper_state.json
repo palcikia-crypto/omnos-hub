@@ -1,51 +1,16 @@
 {
- "equity": 949.0801087536214,
+ "equity": 948.7097369270695,
  "day_key": 20793,
  "day_start_equity": 949.2028702040557,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796504440726,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ETHUSDT-1796599936006",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1435.43,
-   "dist": 6.3715,
-   "rr": 1.5,
-   "tp": 1444.98725,
-   "sl": 1429.0585,
-   "qty": 0.13,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796599936006,
-   "expires_ts": 1796600836006,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 1435.43,
-    "ema_fast": 1435.477111,
-    "ema_slow": 1435.327835,
-    "momentum": 2.5,
-    "vol_spike": 1.885,
-    "atr15": 9.102143,
-    "rsi14": 45.01,
-    "bb_z": 0.11,
-    "don_hi": 1462.0,
-    "don_lo": 1419.25,
-    "adx15": null,
-    "atr_pct": 0.158,
-    "ts": 1796599860000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 67,
-   "ewma": -0.4367,
-   "blocked": 2
+   "n": 68,
+   "ewma": -0.4268,
+   "blocked": 3
   },
   "baseline|volatile": {
    "n": 34,
@@ -72,10 +37,10 @@
   }
  },
  "stats": {
-  "trades": 176,
+  "trades": 177,
   "wins": 60,
-  "losses": 116,
-  "pnl": -50.919891246379265
+  "losses": 117,
+  "pnl": -51.29026307293126
  },
- "updated": 1796600647244
+ "updated": 1796601026485
 }
