@@ -1,68 +1,68 @@
 {
- "equity": 859.5433015280116,
- "day_key": 20793,
- "day_start_equity": 865.5324614320942,
+ "equity": 862.5681464984411,
+ "day_key": 20794,
+ "day_start_equity": 863.2503412089283,
  "consec_losses": 0,
- "paused_until": 1796583660000,
+ "paused_until": 1796600100000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "baseline|range": {
-   "n": 192,
-   "ewma": -0.5533,
-   "blocked": 6
-  },
-  "baseline|volatile": {
-   "n": 46,
-   "ewma": -0.3735,
-   "blocked": 2
+  "mean_reversion|range": {
+   "n": 19,
+   "ewma": -0.4205,
+   "blocked": 28
   },
   "baseline|trend_up": {
-   "n": 134,
-   "ewma": -0.5231,
-   "blocked": 4
+   "n": 123,
+   "ewma": -0.4159,
+   "blocked": 30
   },
-  "trend_follow|trend_up": {
-   "n": 136,
-   "ewma": -0.4079,
-   "blocked": 16
+  "baseline|volatile": {
+   "n": 14,
+   "ewma": -0.4713,
+   "blocked": 26
   },
   "baseline|trend_down": {
-   "n": 90,
-   "ewma": -0.4288,
-   "blocked": 1
+   "n": 162,
+   "ewma": -0.4004,
+   "blocked": 12
+  },
+  "trend_follow|trend_up": {
+   "n": 102,
+   "ewma": -0.41,
+   "blocked": 2
+  },
+  "baseline|range": {
+   "n": 218,
+   "ewma": 0.0914,
+   "blocked": 0
   },
   "trend_follow|trend_down": {
-   "n": 78,
-   "ewma": -0.6552,
-   "blocked": 8
-  },
-  "mean_reversion|range": {
-   "n": 17,
-   "ewma": -0.5373,
-   "blocked": 1
+   "n": 57,
+   "ewma": -0.3902,
+   "blocked": 13
   },
   "breakout|volatile": {
-   "n": 36,
-   "ewma": -0.3662,
-   "blocked": 38
+   "n": 18,
+   "ewma": -0.3796,
+   "blocked": 31
   },
   "breakout|trend_down": {
-   "n": 25,
-   "ewma": -0.4398,
-   "blocked": 11
+   "n": 13,
+   "ewma": -0.5946,
+   "blocked": 3
   },
   "breakout|trend_up": {
-   "n": 66,
-   "ewma": -0.3945,
-   "blocked": 23
+   "n": 10,
+   "ewma": -0.6493,
+   "blocked": 22
   }
  },
  "stats": {
-  "trades": 820,
-  "wins": 305,
-  "losses": 515,
-  "pnl": -140.4566984719866
+  "trades": 736,
+  "wins": 252,
+  "losses": 484,
+  "pnl": -137.43185350155863
  },
- "updated": 1796587197326
+ "updated": 1796609014086
 }
