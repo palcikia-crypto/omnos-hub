@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-07 14:21 UTC",
+ "ts": "2026-12-07 15:58 UTC",
  "books": {
-  "BTCUSDT": {
-   "symbol": "BTCUSDT",
-   "bid": 46501.6,
-   "ask": 46501.7,
-   "spread_bps": 0.02,
-   "imbalance": -0.474,
-   "depth_bid_usd": 13354329,
-   "depth_ask_usd": 37447819,
-   "ts": 1796653282909
+  "NVDAUSDT": {
+   "symbol": "NVDAUSDT",
+   "bid": 132.51,
+   "ask": 132.52,
+   "spread_bps": 0.75,
+   "imbalance": 0.72,
+   "depth_bid_usd": 176234,
+   "depth_ask_usd": 28691,
+   "ts": 1796659085512
   }
  }
 }
