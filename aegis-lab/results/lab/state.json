@@ -1,6 +1,6 @@
 {
  "phase": "deep_scan",
- "steps": 4486,
+ "steps": 4487,
  "llm_used": 3,
  "llm_day": "20261207",
  "last_plan_ts": 1796607220441,
@@ -36,8 +36,8 @@
   "hunt_sterile": 1796374584373,
   "ml_weak": 1795344474075
  },
- "ml_seen_ts": 1796587197916,
- "ml_last_auc": 0.527,
+ "ml_seen_ts": 1796609014654,
+ "ml_last_auc": 0.542,
  "patterns_seen_ts": "2026-12-05 07:48 UTC",
  "hunt_clean": 1,
  "last_escalation": null,
