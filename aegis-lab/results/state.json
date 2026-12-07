@@ -1,63 +1,63 @@
 {
- "equity": 968.0400774127914,
+ "equity": 967.5347141897514,
  "day_key": 20794,
  "day_start_equity": 967.4091782204418,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796103689400,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOXLUSDT-1796626338423",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 36.04,
-   "dist": 0.395,
+   "id": "SNDKUSDT-1796627368446",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 99.9,
+   "dist": 0.5845,
    "rr": 1.5,
-   "tp": 35.4475,
-   "sl": 36.435,
-   "qty": 2.4,
+   "tp": 100.77675,
+   "sl": 99.3155,
+   "qty": 1.551,
    "risk": 1.0,
    "ttl": 900,
-   "opened_ts": 1796626338423,
-   "expires_ts": 1796627238423,
+   "opened_ts": 1796627368446,
+   "expires_ts": 1796628268446,
    "status": "open",
    "source": "okx",
-   "strategy": "mean_reversion",
+   "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 36.04,
-    "ema_fast": 35.786667,
-    "ema_slow": 35.632641,
-    "momentum": 0.41,
-    "vol_spike": 1.264,
-    "atr15": 0.564286,
-    "rsi14": 72.57,
-    "bb_z": 2.284,
-    "don_hi": 38.4,
-    "don_lo": 35.07,
+    "close": 99.9,
+    "ema_fast": 99.671556,
+    "ema_slow": 99.491342,
+    "momentum": 0.64,
+    "vol_spike": 2.344,
+    "atr15": 0.835,
+    "rsi14": 67.74,
+    "bb_z": 2.149,
+    "don_hi": 102.85,
+    "don_lo": 98.59,
     "adx15": null,
-    "atr_pct": 0.263,
-    "ts": 1796626260000
+    "atr_pct": 0.579,
+    "ts": 1796627280000
    }
   }
  ],
  "stats": {
-  "trades": 164,
+  "trades": 165,
   "wins": 65,
-  "losses": 99,
-  "pnl": -31.959922587209416
+  "losses": 100,
+  "pnl": -32.465285810249426
  },
- "updated": 1796627038505,
+ "updated": 1796627382785,
  "adapt": {
   "mean_reversion|range": {
-   "n": 32,
-   "ewma": -0.2452,
+   "n": 33,
+   "ewma": -0.2842,
    "blocked": 0
   },
   "baseline|range": {
    "n": 104,
    "ewma": -0.7552,
-   "blocked": 39
+   "blocked": 0
   },
   "trend_follow|trend_down": {
    "n": 11,
