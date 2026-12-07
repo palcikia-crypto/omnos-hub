@@ -1,87 +1,18 @@
 {
- "equity": 965.5102638509707,
+ "equity": 965.4750068834168,
  "day_key": 20794,
  "day_start_equity": 967.4091782204418,
- "consec_losses": 3,
+ "consec_losses": 1,
  "paused_until": 1796103689400,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SNDKUSDT-1796647539757",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 95.7,
-   "dist": 0.714,
-   "rr": 1.5,
-   "tp": 94.629,
-   "sl": 96.414,
-   "qty": 1.29,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796647539757,
-   "expires_ts": 1796648439757,
-   "status": "open",
-   "source": "binance",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 95.7,
-    "ema_fast": 96.158667,
-    "ema_slow": 96.377056,
-    "momentum": -0.87,
-    "vol_spike": 1.793,
-    "atr15": 1.02,
-    "rsi14": 29.19,
-    "bb_z": -2.081,
-    "don_hi": 100.43,
-    "don_lo": 96.21,
-    "adx15": 37.43,
-    "atr_pct": 0.809,
-    "ts": 1796647440000
-   }
-  },
-  {
-   "id": "NVDAUSDT-1796647539757",
-   "symbol": "NVDAUSDT",
-   "side": "short",
-   "entry": 131.11,
-   "dist": 0.695,
-   "rr": 1.5,
-   "tp": 130.0675,
-   "sl": 131.805,
-   "qty": 1.29,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796647539757,
-   "expires_ts": 1796648439757,
-   "status": "open",
-   "source": "binance",
-   "strategy": "trend_follow",
-   "regime": "trend_down",
-   "features": {
-    "close": 131.11,
-    "ema_fast": 131.574889,
-    "ema_slow": 131.816061,
-    "momentum": -0.89,
-    "vol_spike": 1.214,
-    "atr15": 0.992857,
-    "rsi14": 29.65,
-    "bb_z": -2.303,
-    "don_hi": 137.47,
-    "don_lo": 131.79,
-    "adx15": 40.72,
-    "atr_pct": 0.766,
-    "ts": 1796647440000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 167,
-  "wins": 65,
-  "losses": 102,
-  "pnl": -34.48973614903021
+  "trades": 169,
+  "wins": 66,
+  "losses": 103,
+  "pnl": -34.52499311658418
  },
- "updated": 1796648190239,
+ "updated": 1796648566134,
  "adapt": {
   "mean_reversion|range": {
    "n": 33,
@@ -94,8 +25,8 @@
    "blocked": 33
   },
   "trend_follow|trend_down": {
-   "n": 11,
-   "ewma": -0.1559
+   "n": 12,
+   "ewma": -0.2203
   },
   "baseline|trend_up": {
    "n": 11,
@@ -106,8 +37,8 @@
    "ewma": -0.0544
   },
   "baseline|trend_down": {
-   "n": 16,
-   "ewma": -0.0
+   "n": 17,
+   "ewma": 0.0825
   },
   "baseline|volatile": {
    "n": 52,
