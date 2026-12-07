@@ -1,50 +1,15 @@
 {
- "equity": 947.9893780239898,
+ "equity": 946.884093839855,
  "day_key": 20794,
  "day_start_equity": 948.7097369270695,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796504440726,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "BTCUSDT-1796625668395",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "entry": 48265.9,
-   "dist": 208.895,
-   "rr": 1.5,
-   "tp": 48579.2425,
-   "sl": 48057.005,
-   "qty": 0.004,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796625668395,
-   "expires_ts": 1796626568395,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 48265.9,
-    "ema_fast": 48119.215556,
-    "ema_slow": 48080.744156,
-    "momentum": 88.2,
-    "vol_spike": 1.961,
-    "atr15": 298.421429,
-    "rsi14": 67.18,
-    "bb_z": 2.539,
-    "don_hi": 48221.9,
-    "don_lo": 46080.1,
-    "adx15": null,
-    "atr_pct": 0.474,
-    "ts": 1796625600000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 68,
-   "ewma": -0.4268,
+   "n": 69,
+   "ewma": -0.5286,
    "blocked": 1
   },
   "baseline|volatile": {
@@ -72,10 +37,10 @@
   }
  },
  "stats": {
-  "trades": 179,
+  "trades": 180,
   "wins": 61,
-  "losses": 118,
-  "pnl": -52.01062197601085
+  "losses": 119,
+  "pnl": -53.11590616014566
  },
- "updated": 1796626353304
+ "updated": 1796626696705
 }
