@@ -493137,3 +493137,7 @@
 {"ts": "2026-12-07 12:40 UTC", "event": "paper_realcheck_error", "symbol": "SOXLUSDT", "detail": "no real bars for SOXLUSDT: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-07 12:40 UTC", "event": "paper_realcheck_error", "symbol": "SOXLUSDT", "detail": "no real bars for SOXLUSDT: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-07 12:40 UTC", "event": "paper_realcheck_error", "symbol": "SNDKUSDT", "detail": "no real bars for SNDKUSDT: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-07 12:45 UTC", "event": "paper_open", "symbol": "SNDKUSDT", "side": "short", "strategy": "trend_follow", "detail": "equity 944.48"}
+{"ts": "2026-12-07 12:45 UTC", "event": "paper_open", "symbol": "NVDAUSDT", "side": "short", "strategy": "trend_follow", "detail": "equity 944.48"}
+{"ts": "2026-12-07 12:45 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -10.56"}
+{"ts": "2026-12-07 12:46 UTC", "event": "deep_scan", "verdict": "pass", "days": 90, "tf": "15m", "score_base": -1000000000.0, "trades_base": 190, "score_best": null, "trades_best": null}
