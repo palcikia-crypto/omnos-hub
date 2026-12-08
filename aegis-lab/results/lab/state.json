@@ -1,6 +1,6 @@
 {
- "phase": "ai_escalation",
- "steps": 4901,
+ "phase": "deep_scan",
+ "steps": 4902,
  "llm_used": 6,
  "llm_day": "20261208",
  "last_plan_ts": 1796766525680,
