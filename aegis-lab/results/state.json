@@ -1,97 +1,28 @@
 {
- "equity": 963.7325861830202,
+ "equity": 964.259259012671,
  "day_key": 20795,
  "day_start_equity": 965.6079696208628,
- "consec_losses": 2,
+ "consec_losses": 0,
  "paused_until": 1796103689400,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796755550035",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 32.92,
-   "dist": 0.438,
-   "rr": 1.5,
-   "tp": 32.263,
-   "sl": 33.358,
-   "qty": 2.184,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796755550035,
-   "expires_ts": 1796756450035,
-   "status": "open",
-   "source": "okx",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 32.92,
-    "ema_fast": 32.724444,
-    "ema_slow": 32.639481,
-    "momentum": 0.4,
-    "vol_spike": 1.193,
-    "atr15": 0.625714,
-    "rsi14": 80.65,
-    "bb_z": 2.353,
-    "don_hi": 34.95,
-    "don_lo": 31.73,
-    "adx15": null,
-    "atr_pct": 0.333,
-    "ts": 1796755440000
-   }
-  },
-  {
-   "id": "NVDAUSDT-1796755550035",
-   "symbol": "NVDAUSDT",
-   "side": "short",
-   "entry": 131.49,
-   "dist": 0.609,
-   "rr": 1.5,
-   "tp": 130.5765,
-   "sl": 132.099,
-   "qty": 1.453,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796755550035,
-   "expires_ts": 1796756450035,
-   "status": "open",
-   "source": "okx",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 131.49,
-    "ema_fast": 131.091778,
-    "ema_slow": 130.916407,
-    "momentum": 0.73,
-    "vol_spike": 0.869,
-    "atr15": 0.87,
-    "rsi14": 77.19,
-    "bb_z": 2.679,
-    "don_hi": 133.13,
-    "don_lo": 128.96,
-    "adx15": null,
-    "atr_pct": 0.5,
-    "ts": 1796755440000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 178,
-  "wins": 70,
+  "trades": 180,
+  "wins": 72,
   "losses": 108,
-  "pnl": -36.26741381698071
+  "pnl": -35.740740987329865
  },
- "updated": 1796756252567,
+ "updated": 1796756602752,
  "adapt": {
   "mean_reversion|range": {
-   "n": 38,
-   "ewma": -0.1898,
+   "n": 40,
+   "ewma": -0.0622,
    "blocked": 0
   },
   "baseline|range": {
    "n": 108,
    "ewma": -0.626,
-   "blocked": 0
+   "blocked": 1
   },
   "trend_follow|trend_down": {
    "n": 12,
