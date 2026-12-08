@@ -1,68 +1,68 @@
 {
- "equity": 877.5900207157324,
+ "equity": 891.2304677958479,
  "day_key": 20795,
- "day_start_equity": 878.401480827169,
- "consec_losses": 1,
- "paused_until": 1796636520000,
+ "day_start_equity": 895.0297169824466,
+ "consec_losses": 5,
+ "paused_until": 1796691540000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "trend_follow|trend_down": {
-   "n": 119,
-   "ewma": -0.541,
-   "blocked": 14
+  "baseline|trend_down": {
+   "n": 41,
+   "ewma": -0.4632,
+   "blocked": 5
   },
   "trend_follow|trend_up": {
-   "n": 149,
-   "ewma": -0.458,
-   "blocked": 8
-  },
-  "baseline|range": {
-   "n": 162,
-   "ewma": -0.3684,
-   "blocked": 34
-  },
-  "baseline|trend_down": {
-   "n": 67,
-   "ewma": -0.5897,
-   "blocked": 37
+   "n": 79,
+   "ewma": -0.4534,
+   "blocked": 1
   },
   "baseline|trend_up": {
-   "n": 75,
-   "ewma": -0.4676,
-   "blocked": 35
+   "n": 91,
+   "ewma": -0.5148,
+   "blocked": 3
   },
-  "baseline|volatile": {
-   "n": 13,
-   "ewma": -0.5382,
-   "blocked": 26
+  "trend_follow|trend_down": {
+   "n": 184,
+   "ewma": -0.4768,
+   "blocked": 19
+  },
+  "baseline|range": {
+   "n": 60,
+   "ewma": -0.5707,
+   "blocked": 24
   },
   "mean_reversion|range": {
    "n": 41,
-   "ewma": -0.4961,
-   "blocked": 26
+   "ewma": -0.4236,
+   "blocked": 17
+  },
+  "baseline|volatile": {
+   "n": 39,
+   "ewma": -0.3911,
+   "blocked": 38
   },
   "breakout|volatile": {
-   "n": 74,
-   "ewma": -0.3716,
-   "blocked": 25
+   "n": 51,
+   "ewma": -0.3946,
+   "blocked": 22
   },
   "breakout|trend_down": {
    "n": 15,
-   "ewma": -0.7174,
-   "blocked": 6
+   "ewma": -0.6563,
+   "blocked": 0
   },
   "breakout|trend_up": {
-   "n": 14,
-   "ewma": -0.3739,
-   "blocked": 36
+   "n": 11,
+   "ewma": -0.4114,
+   "blocked": 9
   }
  },
  "stats": {
-  "trades": 729,
-  "wins": 272,
-  "losses": 457,
-  "pnl": -122.40997928426762
+  "trades": 612,
+  "wins": 228,
+  "losses": 384,
+  "pnl": -108.76953220415083
  },
- "updated": 1796739329345
+ "updated": 1796766219311
 }
