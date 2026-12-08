@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -5.61, "base_pf": 0.975, "neighbor_median_sharpe": -5.67, "n_neighbors": 6, "sharpe_half1": -7.16, "sharpe_half2": -4.68, "mc_p5_total": -2.5809, "folds": 32, "params": {"h": 60, "k": 2.0, "n_streak": 3}, "kind": "gold", "symbol": "AVAXUSDT", "tf": "1m", "strategy": "streak_bb", "fee_mode": "maker"}

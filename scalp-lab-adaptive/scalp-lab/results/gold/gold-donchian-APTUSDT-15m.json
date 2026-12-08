@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -5.66, "base_pf": 0.67, "neighbor_median_sharpe": -5.8, "n_neighbors": 2, "sharpe_half1": -6.4, "sharpe_half2": -5.04, "mc_p5_total": -1.8028, "folds": 22, "params": {"n": 60}, "kind": "gold", "symbol": "APTUSDT", "tf": "15m", "strategy": "donchian", "fee_mode": "taker"}
