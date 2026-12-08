@@ -1,53 +1,53 @@
 {
- "equity": 966.6490288520245,
+ "equity": 966.1339687424575,
  "day_key": 20795,
  "day_start_equity": 965.6079696208628,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796103689400,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOXLUSDT-1796699768412",
-   "symbol": "SOXLUSDT",
+   "id": "NVDAUSDT-1796700791816",
+   "symbol": "NVDAUSDT",
    "side": "short",
-   "entry": 34.91,
-   "dist": 0.443,
+   "entry": 133.73,
+   "dist": 0.546,
    "rr": 1.5,
-   "tp": 34.2455,
-   "sl": 35.353,
-   "qty": 2.1550000000000002,
+   "tp": 132.911,
+   "sl": 134.276,
+   "qty": 1.596,
    "risk": 1.0,
    "ttl": 900,
-   "opened_ts": 1796699768412,
-   "expires_ts": 1796700668412,
+   "opened_ts": 1796700791816,
+   "expires_ts": 1796701691816,
    "status": "open",
    "source": "okx",
-   "strategy": "baseline",
+   "strategy": "mean_reversion",
    "regime": "range",
    "features": {
-    "close": 34.91,
-    "ema_fast": 35.079778,
-    "ema_slow": 35.149394,
-    "momentum": -0.39,
-    "vol_spike": 2.534,
-    "atr15": 0.632857,
-    "rsi14": 36.04,
-    "bb_z": -1.969,
-    "don_hi": 35.63,
-    "don_lo": 32.73,
+    "close": 133.73,
+    "ema_fast": 133.187778,
+    "ema_slow": 133.163333,
+    "momentum": 0.87,
+    "vol_spike": 0.687,
+    "atr15": 0.78,
+    "rsi14": 72.92,
+    "bb_z": 2.267,
+    "don_hi": 133.85,
+    "don_lo": 130.04,
     "adx15": null,
     "atr_pct": 0.0,
-    "ts": 1796699700000
+    "ts": 1796700720000
    }
   }
  ],
  "stats": {
-  "trades": 173,
+  "trades": 174,
   "wins": 69,
-  "losses": 104,
-  "pnl": -33.35097114797649
+  "losses": 105,
+  "pnl": -33.86603125754349
  },
- "updated": 1796700458366,
+ "updated": 1796700805024,
  "adapt": {
   "mean_reversion|range": {
    "n": 35,
@@ -55,9 +55,9 @@
    "blocked": 0
   },
   "baseline|range": {
-   "n": 106,
-   "ewma": -0.5556,
-   "blocked": 0
+   "n": 107,
+   "ewma": -0.5495,
+   "blocked": 1
   },
   "trend_follow|trend_down": {
    "n": 12,
