@@ -39,6 +39,40 @@
     "atr_pct": 0.0,
     "ts": 1796754780000
    }
+  },
+  {
+   "id": "SNDKUSDT-1796755206246",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "entry": 88.96,
+   "dist": 0.721,
+   "rr": 1.5,
+   "tp": 87.8785,
+   "sl": 89.681,
+   "qty": 1.291,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796755206246,
+   "expires_ts": 1796756106246,
+   "status": "open",
+   "source": "okx",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 88.96,
+    "ema_fast": 88.684444,
+    "ema_slow": 88.526234,
+    "momentum": 0.6,
+    "vol_spike": 1.577,
+    "atr15": 1.03,
+    "rsi14": 73.73,
+    "bb_z": 2.242,
+    "don_hi": 92.56,
+    "don_lo": 86.12,
+    "adx15": null,
+    "atr_pct": 0.158,
+    "ts": 1796755140000
+   }
   }
  ],
  "stats": {
@@ -47,7 +81,7 @@
   "losses": 106,
   "pnl": -34.115807684909484
  },
- "updated": 1796754872564,
+ "updated": 1796755218559,
  "adapt": {
   "mean_reversion|range": {
    "n": 37,
