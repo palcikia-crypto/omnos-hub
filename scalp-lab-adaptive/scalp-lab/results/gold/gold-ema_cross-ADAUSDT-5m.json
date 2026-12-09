@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -5.76, "base_pf": 0.948, "neighbor_median_sharpe": -5.88, "n_neighbors": 4, "sharpe_half1": -6.49, "sharpe_half2": -5.1, "mc_p5_total": -5.2797, "folds": 47, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "ADAUSDT", "tf": "5m", "strategy": "ema_cross", "fee_mode": "taker"}
