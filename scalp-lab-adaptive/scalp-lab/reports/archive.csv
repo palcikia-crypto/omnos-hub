@@ -1,5 +1,4 @@
 strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wave,verdict
-bb_maker,NEARUSDT,1m,2.338,1.014,1.55,3630,32,0.31,180,,passed
 spike_revert,FILUSDT,1m,2.191,1.135,1.45,98,32,0.31,180,,filtered
 spike_bb,BNBUSDT,5m,1.88,1.181,1.78,52,47,0.32,365,,filtered
 spike_revert,SUIUSDT,1m,1.879,1.14,1.24,95,32,0.31,180,,filtered
@@ -22,6 +21,7 @@ spike_bb,SUIUSDT,5m,1.408,1.075,1.34,155,47,0.3,365,,filtered
 crash_revert,ADAUSDT,5m,1.4,1.097,1.33,86,47,0.21,365,,filtered
 spike_revert,AVAXUSDT,1m,1.396,1.101,0.92,66,32,0.44,180,,filtered
 bollinger_reversion,OPUSDT,1m,1.391,1.01,0.92,5366,32,0.41,180,,filtered
+bb_maker,NEARUSDT,1m,1.374,1.008,0.91,3535,32,0.34,180,,filtered
 spike_bb,SOLUSDT,1m,1.37,1.106,0.91,46,32,0.56,180,,filtered
 crash_revert,SOLUSDT,15m,1.34,1.122,1.23,58,22,0.18,365,,filtered
 crash_revert,LTCUSDT,15m,1.33,1.165,1.22,29,22,0.23,365,,filtered

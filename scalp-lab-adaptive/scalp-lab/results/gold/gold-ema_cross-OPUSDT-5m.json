@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -5.31, "base_pf": 0.953, "neighbor_median_sharpe": -4.95, "n_neighbors": 4, "sharpe_half1": -6.17, "sharpe_half2": -4.49, "mc_p5_total": -5.853, "folds": 47, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "OPUSDT", "tf": "5m", "strategy": "ema_cross", "fee_mode": "taker"}

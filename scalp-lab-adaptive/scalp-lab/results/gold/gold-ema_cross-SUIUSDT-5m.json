@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -6.14, "base_pf": 0.943, "neighbor_median_sharpe": -6.66, "n_neighbors": 4, "sharpe_half1": -5.64, "sharpe_half2": -6.64, "mc_p5_total": -6.0088, "folds": 47, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "SUIUSDT", "tf": "5m", "strategy": "ema_cross", "fee_mode": "taker"}
