@@ -1,63 +1,28 @@
 {
- "equity": 962.6099183618236,
+ "equity": 961.8315179344636,
  "day_key": 20796,
  "day_start_equity": 964.259259012671,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796854654743,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "XAUUSDT-1796858502175",
-   "symbol": "XAUUSDT",
-   "side": "short",
-   "entry": 3834.3,
-   "dist": 14.225,
-   "rr": 1.5,
-   "tp": 3812.9625,
-   "sl": 3848.525,
-   "qty": 0.06,
-   "risk": 1.0,
-   "ttl": 900,
-   "opened_ts": 1796858502175,
-   "expires_ts": 1796859402175,
-   "status": "open",
-   "source": "okx",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 3834.3,
-    "ema_fast": 3824.442222,
-    "ema_slow": 3824.490476,
-    "momentum": 13.8,
-    "vol_spike": 1.897,
-    "atr15": 20.321429,
-    "rsi14": 81.41,
-    "bb_z": 2.792,
-    "don_hi": 3856.9,
-    "don_lo": 3721.4,
-    "adx15": null,
-    "atr_pct": 0.421,
-    "ts": 1796858400000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 191,
+  "trades": 192,
   "wins": 76,
-  "losses": 115,
-  "pnl": -37.39008163817739
+  "losses": 116,
+  "pnl": -38.16848206553736
  },
- "updated": 1796859377115,
+ "updated": 1796859660883,
  "adapt": {
   "mean_reversion|range": {
-   "n": 47,
-   "ewma": 0.0493,
+   "n": 48,
+   "ewma": -0.0749,
    "blocked": 0
   },
   "baseline|range": {
    "n": 110,
    "ewma": -0.6896,
-   "blocked": 17
+   "blocked": 20
   },
   "trend_follow|trend_down": {
    "n": 13,
