@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-09 18:11 UTC",
-  "trades": 18,
-  "recorded_total": -12.038,
-  "real_total": -10.56,
-  "realism_bias": 1.477,
-  "avg_bias": 0.082,
+  "updated": "2026-12-09 18:17 UTC",
+  "trades": 20,
+  "recorded_total": -13.64,
+  "real_total": -11.859,
+  "realism_bias": 1.781,
+  "avg_bias": 0.089,
   "ambiguous": 0,
   "kind_mismatch": 0,
   "errors": 0
@@ -224,6 +224,30 @@
    "kind_real": "loss",
    "pnl_recorded": -1.0688,
    "pnl_real": -0.8398,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1796824889259",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-09 14:01",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.4947,
+   "pnl_real": -0.3968,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1796824889259",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "opened": "12-09 14:01",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.1078,
+   "pnl_real": -0.9019,
    "ambiguous": false,
    "match": true
   }
