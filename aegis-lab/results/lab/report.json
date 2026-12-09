@@ -1,18 +1,25 @@
 {
- "ts": "2026-12-09 23:17 UTC",
+ "ts": "2026-12-09 23:25 UTC",
  "phase": "evaluate",
- "steps": 5170,
+ "steps": 5171,
  "llm_used_today": 6,
  "llm_day_limit": 6,
- "queue_left": 1,
- "checkpoints": 0,
+ "queue_left": 0,
+ "checkpoints": 1,
  "baseline": {
   "score": -1000000000.0,
   "trades": 85,
   "wins": 27,
   "pnl": -20.69
  },
- "best": null,
+ "best": {
+  "name": "pack_squeeze_break",
+  "score": 3.994,
+  "trades": 125,
+  "wins": 60,
+  "pnl": 2.64,
+  "note": "охота: пробой сжатого Donchian-канала"
+ },
  "promoted": [],
  "last": {
   "evaluated": 1
@@ -38,10 +45,10 @@
   "wins": 67,
   "pnl": -61.34,
   "open": 0,
-  "active_pack": null
+  "active_pack": "pack_squeeze_break"
  },
  "paper_realcheck": {
-  "updated": "2026-12-09 23:16 UTC",
+  "updated": "2026-12-09 23:22 UTC",
   "trades": 20,
   "real_total": -11.859,
   "recorded_total": -13.64,

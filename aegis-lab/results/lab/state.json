@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 5170,
+ "steps": 5171,
  "llm_used": 6,
  "llm_day": "20261209",
  "last_plan_ts": 1796796959183,
@@ -25,36 +25,42 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "pack_scalp",
-   "params": {
-    "s_scalp": 1,
-    "ttl_min": 180,
-    "ttl_max": 300
-   },
-   "note": "охота: pack скальпинга на спокойном рынке"
+ "queue": [],
+ "q_idx": 0,
+ "best": {
+  "name": "pack_squeeze_break",
+  "score": 3.994,
+  "trades": 125,
+  "wins": 60,
+  "losses": 65,
+  "pnl": 2.64,
+  "params": {
+   "fee_edge_mult": 2.2,
+   "ttl_min": 300,
+   "ttl_max": 900,
+   "max_concurrent": 3,
+   "risk_per_trade": 1.0,
+   "loss_streak_pause": 4,
+   "atr_k": 0.7,
+   "rr": 1.5,
+   "vol_spike_min": 1.6,
+   "spread_buffer": 0.0002,
+   "s_pump_fade": null,
+   "s_scalp": null,
+   "s_squeeze_break": 1,
+   "pump_spike_min": null,
+   "pump_move_atr": null,
+   "scalp_vol_max": null,
+   "scalp_tilt_min": null,
+   "squeeze_width_max": null,
+   "squeeze_vol_min": null
   },
-  {
-   "name": "pack_pump_fade",
-   "params": {
-    "s_pump_fade": 1
-   },
-   "note": "охота: фейд пампов/дампов на аномальном объёме"
-  },
-  {
-   "name": "pack_squeeze_break",
-   "params": {
-    "s_squeeze_break": 1
-   },
-   "note": "охота: пробой сжатого Donchian-канала"
-  }
- ],
- "q_idx": 2,
- "best": null,
+  "note": "охота: пробой сжатого Donchian-канала",
+  "module": null
+ },
  "promoted": [],
- "ckpts": 0,
- "pending": null,
+ "ckpts": 1,
+ "pending": 1,
  "triggers": {
   "ml_shift": 1796832021065,
   "hunt_sterile": 1796846835027,

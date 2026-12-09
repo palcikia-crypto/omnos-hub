@@ -1,0 +1,32 @@
+{
+ "ts": "2026-12-09 23:23 UTC",
+ "name": "pack_squeeze_break",
+ "score": 3.994,
+ "trades": 125,
+ "wins": 60,
+ "losses": 65,
+ "pnl": 2.64,
+ "params": {
+  "fee_edge_mult": 2.2,
+  "ttl_min": 300,
+  "ttl_max": 900,
+  "max_concurrent": 3,
+  "risk_per_trade": 1.0,
+  "loss_streak_pause": 4,
+  "atr_k": 0.7,
+  "rr": 1.5,
+  "vol_spike_min": 1.6,
+  "spread_buffer": 0.0002,
+  "s_pump_fade": null,
+  "s_scalp": null,
+  "s_squeeze_break": 1,
+  "pump_spike_min": null,
+  "pump_move_atr": null,
+  "scalp_vol_max": null,
+  "scalp_tilt_min": null,
+  "squeeze_width_max": null,
+  "squeeze_vol_min": null
+ },
+ "note": "охота: пробой сжатого Donchian-канала",
+ "module": null
+}
