@@ -1,50 +1,50 @@
 {
- "equity": 943.1004523473447,
+ "equity": 942.8263673670326,
  "day_key": 20796,
  "day_start_equity": 941.7065339639639,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796731270804,
  "halted_until": 0,
  "positions": [
   {
-   "id": "ETHUSDT-1796823110148",
-   "symbol": "ETHUSDT",
+   "id": "SOXLUSDT-1796824183363",
+   "symbol": "SOXLUSDT",
    "side": "long",
-   "entry": 1477.41,
-   "dist": 6.4795,
+   "entry": 32.71,
+   "dist": 0.315,
    "rr": 1.5,
-   "tp": 1487.12925,
-   "sl": 1470.9305,
-   "qty": 0.13,
+   "tp": 33.1825,
+   "sl": 32.395,
+   "qty": 2.988,
    "risk": 1.0,
    "ttl": 900,
-   "opened_ts": 1796823110148,
-   "expires_ts": 1796824010148,
+   "opened_ts": 1796824183363,
+   "expires_ts": 1796825083363,
    "status": "open",
    "source": "lab-paper",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 1477.41,
-    "ema_fast": 1474.341556,
-    "ema_slow": 1473.308268,
-    "momentum": 5.41,
-    "vol_spike": 1.624,
-    "atr15": 9.256429,
-    "rsi14": 66.77,
-    "bb_z": 3.012,
-    "don_hi": 1480.99,
-    "don_lo": 1434.23,
+    "close": 32.71,
+    "ema_fast": 32.461111,
+    "ema_slow": 32.280996,
+    "momentum": 0.57,
+    "vol_spike": 2.364,
+    "atr15": 0.45,
+    "rsi14": 84.85,
+    "bb_z": 1.821,
+    "don_hi": 32.64,
+    "don_lo": 30.49,
     "adx15": null,
-    "atr_pct": 0.105,
-    "ts": 1796823000000
+    "atr_pct": 0.474,
+    "ts": 1796824080000
    }
   }
  ],
  "adapt": {
   "baseline|range": {
-   "n": 78,
-   "ewma": -0.0915,
+   "n": 79,
+   "ewma": -0.1189,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -60,7 +60,7 @@
   "mean_reversion|range": {
    "n": 61,
    "ewma": -0.5035,
-   "blocked": 3
+   "blocked": 4
   },
   "trend_follow|trend_down": {
    "n": 3,
@@ -72,10 +72,10 @@
   }
  },
  "stats": {
-  "trades": 196,
+  "trades": 197,
   "wins": 67,
-  "losses": 129,
-  "pnl": -56.899547652656054
+  "losses": 130,
+  "pnl": -57.17363263296808
  },
- "updated": 1796823831751
+ "updated": 1796824183363
 }
