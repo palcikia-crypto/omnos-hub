@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-09 20:02 UTC",
+ "ts": "2026-12-09 20:08 UTC",
  "phase": "evaluate",
- "steps": 5131,
+ "steps": 5132,
  "llm_used_today": 6,
  "llm_day_limit": 6,
- "queue_left": 3,
+ "queue_left": 2,
  "checkpoints": 0,
  "baseline": {
   "score": -1000000000.0,
@@ -15,7 +15,7 @@
  "best": null,
  "promoted": [],
  "last": {
-  "hunt": 3
+  "evaluated": 1
  },
  "patterns": {
   "count": 0,
@@ -41,7 +41,7 @@
   "active_pack": null
  },
  "paper_realcheck": {
-  "updated": "2026-12-09 20:01 UTC",
+  "updated": "2026-12-09 20:07 UTC",
   "trades": 20,
   "real_total": -11.859,
   "recorded_total": -13.64,
