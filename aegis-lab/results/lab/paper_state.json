@@ -1,5 +1,5 @@
 {
- "equity": 941.212861367235,
+ "equity": 942.160438150979,
  "day_key": 20796,
  "day_start_equity": 941.7065339639639,
  "consec_losses": 0,
@@ -7,55 +7,55 @@
  "halted_until": 0,
  "positions": [
   {
-   "id": "ETHUSDT-1796819567199",
-   "symbol": "ETHUSDT",
+   "id": "BTCUSDT-1796819919280",
+   "symbol": "BTCUSDT",
    "side": "long",
-   "entry": 1453.36,
-   "dist": 5.211,
+   "entry": 49187.9,
+   "dist": 206.01,
    "rr": 1.5,
-   "tp": 1461.1765,
-   "sl": 1448.149,
-   "qty": 0.16,
+   "tp": 49496.915,
+   "sl": 48981.89,
+   "qty": 0.004,
    "risk": 1.0,
    "ttl": 900,
-   "opened_ts": 1796819567199,
-   "expires_ts": 1796820467199,
+   "opened_ts": 1796819919280,
+   "expires_ts": 1796820819280,
    "status": "open",
    "source": "lab-paper",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 1453.36,
-    "ema_fast": 1449.417778,
-    "ema_slow": 1447.128831,
-    "momentum": 6.45,
-    "vol_spike": 3.233,
-    "atr15": 7.444286,
-    "rsi14": 79.92,
-    "bb_z": 2.396,
-    "don_hi": 1463.6,
-    "don_lo": 1430.05,
+    "close": 49187.9,
+    "ema_fast": 48973.882222,
+    "ema_slow": 48842.999567,
+    "momentum": 409.1,
+    "vol_spike": 1.62,
+    "atr15": 294.3,
+    "rsi14": 95.4,
+    "bb_z": 2.518,
+    "don_hi": 49271.7,
+    "don_lo": 47965.2,
     "adx15": null,
-    "atr_pct": 0.632,
-    "ts": 1796819460000
+    "atr_pct": 0.842,
+    "ts": 1796819820000
    }
   }
  ],
  "adapt": {
   "baseline|range": {
-   "n": 74,
-   "ewma": -0.4889,
+   "n": 75,
+   "ewma": -0.2734,
    "blocked": 0
   },
   "baseline|volatile": {
    "n": 39,
    "ewma": -0.4309,
-   "blocked": 18
+   "blocked": 20
   },
   "breakout|volatile": {
    "n": 14,
    "ewma": -0.7426,
-   "blocked": 13
+   "blocked": 15
   },
   "mean_reversion|range": {
    "n": 61,
@@ -72,10 +72,10 @@
   }
  },
  "stats": {
-  "trades": 192,
-  "wins": 64,
+  "trades": 193,
+  "wins": 65,
   "losses": 128,
-  "pnl": -58.78713863276581
+  "pnl": -57.8395618490218
  },
- "updated": 1796819567199
+ "updated": 1796819919280
 }
