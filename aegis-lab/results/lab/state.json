@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 5168,
+ "steps": 5169,
  "llm_used": 6,
  "llm_day": "20261209",
  "last_plan_ts": 1796796959183,
@@ -50,7 +50,7 @@
    "note": "охота: пробой сжатого Donchian-канала"
   }
  ],
- "q_idx": 0,
+ "q_idx": 1,
  "best": null,
  "promoted": [],
  "ckpts": 0,
@@ -63,8 +63,8 @@
  },
  "ml_seen_ts": 1796846711928,
  "ml_last_auc": 0.533,
- "patterns_seen_ts": "2026-12-09 20:02 UTC",
- "hunt_clean": 0,
+ "patterns_seen_ts": "2026-12-09 23:05 UTC",
+ "hunt_clean": 1,
  "last_escalation": "ml_shift",
  "deep_scan": {
   "ts": "2026-12-09 18:17 UTC",
