@@ -1,68 +1,137 @@
 {
- "equity": 862.1345237612428,
+ "equity": 850.5215898404509,
  "day_key": 20796,
- "day_start_equity": 861.9795349491545,
- "consec_losses": 2,
- "paused_until": 1796647860000,
+ "day_start_equity": 855.5269859715531,
+ "consec_losses": 1,
+ "paused_until": 1796766000000,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SNDKUSDT-1796830800000",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 93.48,
+   "dist": 1.160571,
+   "rr": 1.5,
+   "tp": 95.220857,
+   "sl": 92.319429,
+   "qty": 0.8210000000000001,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796830800000,
+   "expires_ts": 1796831700000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 93.48,
+    "ema_fast": 92.725333,
+    "ema_slow": 92.013766,
+    "momentum": 1.71,
+    "vol_spike": 1.469,
+    "atr15": 1.450714,
+    "rsi14": 77.75,
+    "bb_z": 1.742,
+    "don_hi": 92.11,
+    "don_lo": 85.22,
+    "adx15": 39.29,
+    "atr_pct": 0.936,
+    "ts": 1796830800000
+   }
+  },
+  {
+   "id": "NVDAUSDT-1796831100000",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "entry": 132.9,
+   "dist": 1.306286,
+   "rr": 1.5,
+   "tp": 134.859429,
+   "sl": 131.593714,
+   "qty": 0.721,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796831100000,
+   "expires_ts": 1796832000000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 132.9,
+    "ema_fast": 132.956,
+    "ema_slow": 132.433333,
+    "momentum": 0.72,
+    "vol_spike": 1.308,
+    "atr15": 1.632857,
+    "rsi14": 78.71,
+    "bb_z": 0.844,
+    "don_hi": 134.49,
+    "don_lo": 128.19,
+    "adx15": 31.31,
+    "atr_pct": 0.085,
+    "ts": 1796831100000
+   }
+  }
+ ],
  "adapt": {
-  "baseline|trend_down": {
-   "n": 224,
-   "ewma": 0.0131,
+  "baseline|range": {
+   "n": 195,
+   "ewma": -0.1922,
    "blocked": 1
   },
-  "trend_follow|trend_up": {
-   "n": 75,
-   "ewma": -0.5082,
-   "blocked": 25
-  },
   "trend_follow|trend_down": {
-   "n": 122,
-   "ewma": -0.3599,
-   "blocked": 31
+   "n": 157,
+   "ewma": -0.388,
+   "blocked": 14
+  },
+  "trend_follow|trend_up": {
+   "n": 239,
+   "ewma": -0.1314,
+   "blocked": 0
   },
   "baseline|trend_up": {
-   "n": 91,
-   "ewma": -0.3787,
-   "blocked": 24
+   "n": 69,
+   "ewma": -0.4668,
+   "blocked": 16
   },
-  "baseline|range": {
-   "n": 133,
-   "ewma": -0.3538,
-   "blocked": 17
-  },
-  "baseline|volatile": {
-   "n": 28,
-   "ewma": -0.5853,
-   "blocked": 20
+  "baseline|trend_down": {
+   "n": 86,
+   "ewma": -0.4691,
+   "blocked": 1
   },
   "mean_reversion|range": {
-   "n": 99,
-   "ewma": -0.4786,
-   "blocked": 5
+   "n": 14,
+   "ewma": -0.4974,
+   "blocked": 11
+  },
+  "baseline|volatile": {
+   "n": 15,
+   "ewma": -0.7105,
+   "blocked": 13
   },
   "breakout|volatile": {
-   "n": 37,
-   "ewma": -0.456,
+   "n": 23,
+   "ewma": -0.4483,
    "blocked": 15
   },
   "breakout|trend_down": {
-   "n": 51,
-   "ewma": -0.3782,
-   "blocked": 9
+   "n": 15,
+   "ewma": -0.4203,
+   "blocked": 10
   },
   "breakout|trend_up": {
-   "n": 65,
-   "ewma": -0.5034,
-   "blocked": 20
+   "n": 10,
+   "ewma": -0.5585,
+   "blocked": 17
   }
  },
  "stats": {
-  "trades": 925,
-  "wins": 368,
-  "losses": 557,
-  "pnl": -137.86547623875575
+  "trades": 823,
+  "wins": 313,
+  "losses": 510,
+  "pnl": -149.4784101595484
  },
- "updated": 1796796608476
+ "updated": 1796831626108
 }
