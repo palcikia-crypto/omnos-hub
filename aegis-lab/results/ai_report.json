@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-08 19:03:25 UTC",
+ "ts": "2026-12-09 03:02:58 UTC",
  "latency_s": 0.0,
  "ok": false,
  "error": "no WAI_TOKEN/WAI_ACCOUNT",
- "last_trade_closed": 1796756450035
+ "last_trade_closed": 1796785197286
 }
