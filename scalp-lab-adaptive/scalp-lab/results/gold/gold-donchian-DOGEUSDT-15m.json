@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -7.12, "base_pf": 0.592, "neighbor_median_sharpe": -7.5, "n_neighbors": 2, "sharpe_half1": -8.42, "sharpe_half2": -5.71, "mc_p5_total": -1.5572, "folds": 22, "params": {"n": 60}, "kind": "gold", "symbol": "DOGEUSDT", "tf": "15m", "strategy": "donchian", "fee_mode": "taker"}
