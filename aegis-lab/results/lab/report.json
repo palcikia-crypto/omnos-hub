@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-10 00:20 UTC",
- "phase": "deep_scan",
- "steps": 5182,
- "llm_used_today": 1,
+ "ts": "2026-12-10 00:25 UTC",
+ "phase": "ai_escalation",
+ "steps": 5183,
+ "llm_used_today": 2,
  "llm_day_limit": 6,
  "queue_left": 0,
  "checkpoints": 1,
@@ -21,7 +21,9 @@
   "note": "охота: пробой сжатого Donchian-канала"
  },
  "promoted": [],
- "last": {},
+ "last": {
+  "planned": false
+ },
  "patterns": {
   "count": 0,
   "ts": "2026-12-09 23:05 UTC",
@@ -46,10 +48,14 @@
   "active_pack": "pack_squeeze_break"
  },
  "paper_realcheck": {
-  "updated": "2026-12-10 00:19 UTC",
+  "updated": "2026-12-10 00:25 UTC",
   "trades": 20,
   "real_total": -11.859,
   "recorded_total": -13.64,
   "avg_bias": 0.089
+ },
+ "escalation": {
+  "kind": "realism_mismatch",
+  "llm_used": 2
  }
 }
