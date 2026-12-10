@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-09 23:21 UTC",
+ "ts": "2026-12-10 01:16 UTC",
  "books": {
-  "XAUUSDT": {
-   "symbol": "XAUUSDT",
-   "bid": 3831.7,
-   "ask": 3831.8,
-   "spread_bps": 0.26,
-   "imbalance": -0.007,
-   "depth_bid_usd": 304174899,
-   "depth_ask_usd": 308602215,
-   "ts": 1796858516076
+  "NVDAUSDT": {
+   "symbol": "NVDAUSDT",
+   "bid": 133.45,
+   "ask": 133.46,
+   "spread_bps": 0.75,
+   "imbalance": 0.14,
+   "depth_bid_usd": 64347,
+   "depth_ask_usd": 48567,
+   "ts": 1796865373342
   }
  }
 }
