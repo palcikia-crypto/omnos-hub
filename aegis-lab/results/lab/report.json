@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-10 16:53 UTC",
- "phase": "evaluate",
- "steps": 5374,
+ "ts": "2026-12-10 16:59 UTC",
+ "phase": "deep_scan",
+ "steps": 5375,
  "llm_used_today": 6,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -21,9 +21,7 @@
   "note": "охота: пробой сжатого Donchian-канала"
  },
  "promoted": [],
- "last": {
-  "evaluated": 1
- },
+ "last": {},
  "patterns": {
   "count": 0,
   "ts": "2026-12-10 16:35 UTC",
@@ -48,7 +46,7 @@
   "active_pack": "pack_squeeze_break"
  },
  "paper_realcheck": {
-  "updated": "2026-12-10 16:52 UTC",
+  "updated": "2026-12-10 16:58 UTC",
   "trades": 24,
   "real_total": -13.694,
   "recorded_total": -15.879,
