@@ -15,7 +15,7 @@
   "baseline|volatile": {
    "n": 39,
    "ewma": -0.4309,
-   "blocked": 36
+   "blocked": 37
   },
   "breakout|volatile": {
    "n": 14,
@@ -42,5 +42,5 @@
   "losses": 142,
   "pnl": -63.59228986501896
  },
- "updated": 1796913243795
+ "updated": 1796913621382
 }
