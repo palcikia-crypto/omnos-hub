@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-10 08:13 UTC",
+ "ts": "2026-12-10 08:18 UTC",
  "phase": "deep_scan",
- "steps": 5274,
+ "steps": 5275,
  "llm_used_today": 6,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -21,21 +21,23 @@
   "note": "охота: пробой сжатого Donchian-канала"
  },
  "promoted": [],
- "last": {},
+ "last": {
+  "deep_scan": "fail"
+ },
  "patterns": {
   "count": 0,
   "ts": "2026-12-10 05:24 UTC",
   "top": []
  },
  "deep_scan": {
-  "ts": "2026-12-10 02:09 UTC",
+  "ts": "2026-12-10 08:18 UTC",
   "verdict": "fail",
   "days": 90,
   "tf": "15m",
   "score_base": -1000000000.0,
   "score_best": -1000000000.0,
-  "trades_base": 209,
-  "trades_best": 209
+  "trades_base": 178,
+  "trades_best": 178
  },
  "paper": {
   "equity": 937.91,
@@ -46,11 +48,11 @@
   "active_pack": "pack_squeeze_break"
  },
  "paper_realcheck": {
-  "updated": "2026-12-10 08:12 UTC",
-  "trades": 22,
-  "real_total": -12.149,
-  "recorded_total": -14.038,
-  "avg_bias": 0.086
+  "updated": "2026-12-10 08:17 UTC",
+  "trades": 24,
+  "real_total": -13.694,
+  "recorded_total": -15.879,
+  "avg_bias": 0.091
  },
  "escalation": {
   "kind": "realism_mismatch",

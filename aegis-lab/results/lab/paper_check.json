@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-10 08:12 UTC",
-  "trades": 22,
-  "recorded_total": -14.038,
-  "real_total": -12.149,
-  "realism_bias": 1.889,
-  "avg_bias": 0.086,
+  "updated": "2026-12-10 08:17 UTC",
+  "trades": 24,
+  "recorded_total": -15.879,
+  "real_total": -13.694,
+  "realism_bias": 2.185,
+  "avg_bias": 0.091,
   "ambiguous": 0,
   "kind_mismatch": 0,
   "errors": 0
@@ -272,6 +272,30 @@
    "kind_real": "timeout",
    "pnl_recorded": -0.3079,
    "pnl_real": -0.2816,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1796874127184",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "opened": "12-10 03:42",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.7512,
+   "pnl_real": -0.7769,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796824889259",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "12-09 14:01",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.0904,
+   "pnl_real": -0.7681,
    "ambiguous": false,
    "match": true
   }

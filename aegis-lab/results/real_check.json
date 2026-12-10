@@ -1,14 +1,14 @@
 {
  "summary": {
-  "updated": "2026-12-10 08:12 UTC",
-  "trades": 138,
-  "recorded_total": -36.994,
-  "real_total": -37.153,
-  "realism_bias": -0.16,
-  "avg_bias": -0.001,
+  "updated": "2026-12-10 08:17 UTC",
+  "trades": 150,
+  "recorded_total": -40.214,
+  "real_total": -40.161,
+  "realism_bias": 0.053,
+  "avg_bias": 0.0,
   "ambiguous": 0,
   "kind_mismatch": 3,
-  "errors": 59
+  "errors": 0
  },
  "trades": [
   {
@@ -1664,6 +1664,150 @@
    "kind_real": "timeout",
    "pnl_recorded": 0.3873,
    "pnl_real": 0.378,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796878718763",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "opened": "12-10 04:58",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.0091,
+   "pnl_real": -0.938,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1796871144787",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "opened": "12-10 02:52",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.3187,
+   "pnl_real": -0.4807,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796871144787",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "12-10 02:52",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.0521,
+   "pnl_real": -1.2279,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796653269176",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "12-07 14:21",
+   "status_recorded": "win",
+   "kind_real": "win",
+   "pnl_recorded": 0.888,
+   "pnl_real": 0.8289,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1796647539757",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "opened": "12-07 12:45",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.5853,
+   "pnl_real": -0.5724,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1796647539757",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-07 12:45",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.5501,
+   "pnl_real": 0.6016,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1795120427698",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "11-19 20:33",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.6637,
+   "pnl_real": -0.6961,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1795119386897",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "opened": "11-19 20:16",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.1879,
+   "pnl_real": 0.6044,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1795117900270",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "11-19 19:51",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.2806,
+   "pnl_real": 0.1469,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1795117900270",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "opened": "11-19 19:51",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.0222,
+   "pnl_real": -0.8958,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1795117900270",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "opened": "11-19 19:51",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.7889,
+   "pnl_real": -0.7337,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1795112824511",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "opened": "11-19 18:27",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.3126,
+   "pnl_real": 0.3551,
    "ambiguous": false,
    "match": true
   }
