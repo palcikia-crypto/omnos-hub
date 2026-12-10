@@ -1,50 +1,50 @@
 {
- "equity": 936.9236267710146,
+ "equity": 937.2498484840582,
  "day_key": 20797,
  "day_start_equity": 938.6585621849222,
- "consec_losses": 3,
+ "consec_losses": 0,
  "paused_until": 1796878905546,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SNDKUSDT-1796907922024",
-   "symbol": "SNDKUSDT",
+   "id": "NVDAUSDT-1796909092944",
+   "symbol": "NVDAUSDT",
    "side": "long",
-   "entry": 91.3,
-   "dist": 0.4415,
+   "entry": 133.26,
+   "dist": 0.478,
    "rr": 1.5,
-   "tp": 91.96225,
-   "sl": 90.8585,
-   "qty": 2.0140000000000002,
+   "tp": 133.977,
+   "sl": 132.782,
+   "qty": 1.792,
    "risk": 1.0,
    "ttl": 900,
-   "opened_ts": 1796907922024,
-   "expires_ts": 1796908822024,
+   "opened_ts": 1796909092944,
+   "expires_ts": 1796909992944,
    "status": "open",
    "source": "lab-paper",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 91.3,
-    "ema_fast": 91.26,
-    "ema_slow": 91.238095,
-    "momentum": 0.14,
-    "vol_spike": 2.224,
-    "atr15": 0.630714,
-    "rsi14": 53.33,
-    "bb_z": 1.022,
-    "don_hi": 92.98,
-    "don_lo": 89.84,
+    "close": 133.26,
+    "ema_fast": 133.311556,
+    "ema_slow": 133.009351,
+    "momentum": 0.22,
+    "vol_spike": 3.23,
+    "atr15": 0.682857,
+    "rsi14": 71.07,
+    "bb_z": 0.71,
+    "don_hi": 134.88,
+    "don_lo": 132.06,
     "adx15": null,
-    "atr_pct": 0.0,
-    "ts": 1796907840000
+    "atr_pct": 0.053,
+    "ts": 1796908980000
    }
   }
  ],
  "adapt": {
   "baseline|range": {
-   "n": 89,
-   "ewma": -0.4256,
+   "n": 90,
+   "ewma": -0.3128,
    "blocked": 3
   },
   "baseline|volatile": {
@@ -72,10 +72,10 @@
   }
  },
  "stats": {
-  "trades": 208,
-  "wins": 68,
+  "trades": 209,
+  "wins": 69,
   "losses": 140,
-  "pnl": -63.076373228986085
+  "pnl": -62.75015151594246
  },
- "updated": 1796908804009
+ "updated": 1796909092944
 }
