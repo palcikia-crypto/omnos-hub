@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-10 13:00 UTC",
+ "ts": "2026-12-10 13:05 UTC",
  "phase": "cooldown",
- "steps": 5332,
+ "steps": 5333,
  "llm_used_today": 6,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -45,11 +45,11 @@
   "trades": 207,
   "wins": 68,
   "pnl": -62.0,
-  "open": 1,
+  "open": 2,
   "active_pack": "pack_squeeze_break"
  },
  "paper_realcheck": {
-  "updated": "2026-12-10 13:00 UTC",
+  "updated": "2026-12-10 13:05 UTC",
   "trades": 24,
   "real_total": -13.694,
   "recorded_total": -15.879,
