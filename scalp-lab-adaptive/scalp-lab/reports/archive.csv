@@ -4,8 +4,9 @@ spike_revert,FILUSDT,1m,2.191,1.135,1.45,98,32,0.31,180,,filtered
 spike_bb,BNBUSDT,5m,1.88,1.181,1.78,52,47,0.32,365,,filtered
 spike_revert,SUIUSDT,1m,1.879,1.14,1.24,95,32,0.31,180,,filtered
 crash_revert,SUIUSDT,1m,1.848,1.437,1.22,14,32,0.44,180,,filtered
+bollinger_reversion,NEARUSDT,5m,1.844,1.025,1.75,2784,47,0.38,365,,passed
 bb_maker,NEARUSDT,1m,1.842,1.011,1.22,3659,32,0.34,180,,passed
-bollinger_reversion,NEARUSDT,5m,1.665,1.023,1.58,2860,47,0.38,365,,passed
+wick_vol,OPUSDT,15m,1.755,1.055,1.61,486,22,0.23,365,,passed
 spike_revert,PEPEUSDT,1m,1.628,1.067,1.08,125,32,0.28,180,,filtered
 spike_revert,DOTUSDT,1m,1.624,1.124,1.07,55,32,0.44,180,,filtered
 spike_bb,OPUSDT,1m,1.592,1.064,1.05,137,32,0.34,180,,filtered
@@ -29,7 +30,6 @@ spike_follow,SOLUSDT,1m,1.329,1.087,0.88,76,32,0.31,180,,filtered
 spike_bb,DOGEUSDT,5m,1.283,1.086,1.22,106,47,0.36,365,,filtered
 spike_bb,ADAUSDT,15m,1.279,1.063,1.17,146,22,0.23,365,,filtered
 squeeze_pop,ADAUSDT,5m,1.276,1.076,1.21,95,47,0.36,365,,filtered
-wick_vol,OPUSDT,15m,1.256,1.048,2.31,1846,22,0.41,1460,,passed
 spike_revert,ATOMUSDT,1m,1.237,1.07,0.82,70,32,0.31,180,,filtered
 flow_fade,ATOMUSDT,1m,1.232,1.042,0.82,249,32,0.38,180,,filtered
 spike_bb,AVAXUSDT,5m,1.219,1.056,1.16,179,47,0.34,365,,filtered
