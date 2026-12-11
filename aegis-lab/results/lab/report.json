@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-11 04:25 UTC",
+ "ts": "2026-12-11 04:31 UTC",
  "phase": "evaluate",
- "steps": 5497,
+ "steps": 5498,
  "llm_used_today": 6,
  "llm_day_limit": 6,
- "queue_left": 2,
+ "queue_left": 1,
  "checkpoints": 1,
  "baseline": {
   "score": -1000000000.0,
@@ -48,7 +48,7 @@
   "active_pack": "pack_squeeze_break"
  },
  "paper_realcheck": {
-  "updated": "2026-12-11 04:24 UTC",
+  "updated": "2026-12-11 04:30 UTC",
   "trades": 26,
   "real_total": -14.871,
   "recorded_total": -17.155,
