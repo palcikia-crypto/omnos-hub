@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-11 10:09 UTC",
-  "trades": 26,
-  "recorded_total": -17.155,
-  "real_total": -14.871,
-  "realism_bias": 2.283,
-  "avg_bias": 0.088,
+  "updated": "2026-12-11 10:15 UTC",
+  "trades": 28,
+  "recorded_total": -18.755,
+  "real_total": -15.986,
+  "realism_bias": 2.768,
+  "avg_bias": 0.099,
   "ambiguous": 0,
   "kind_mismatch": 1,
   "errors": 0
@@ -320,6 +320,30 @@
    "kind_real": "timeout",
    "pnl_recorded": -0.4915,
    "pnl_real": -0.0154,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1796969639417",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-11 06:13",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.4408,
+   "pnl_real": -0.4672,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "NVDAUSDT-1796953941726",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "opened": "12-11 01:52",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -1.1591,
+   "pnl_real": -0.6478,
    "ambiguous": false,
    "match": true
   }
