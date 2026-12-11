@@ -1,6 +1,6 @@
 {
  "phase": "cooldown",
- "steps": 5594,
+ "steps": 5595,
  "llm_used": 6,
  "llm_day": "20261211",
  "last_plan_ts": 1796956898240,
@@ -65,7 +65,7 @@
   "ml_shift": 1796956898145,
   "hunt_sterile": 1796963089441,
   "ml_weak": 1795344474075,
-  "realism_mismatch": 1796986736888,
+  "realism_mismatch": 1796993991335,
   "deep_scan_fail": 1796868884136
  },
  "ml_seen_ts": 1796956668607,
