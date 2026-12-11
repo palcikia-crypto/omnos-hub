@@ -12,7 +12,7 @@
   "losses": 122,
   "pnl": -42.17800973777554
  },
- "updated": 1796965591582,
+ "updated": 1796965873591,
  "adapt": {
   "mean_reversion|range": {
    "n": 52,
