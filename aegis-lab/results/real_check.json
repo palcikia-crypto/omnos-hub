@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated": "2026-12-11 10:15 UTC",
+  "updated": "2026-12-11 10:20 UTC",
   "trades": 174,
   "recorded_total": -37.302,
   "real_total": -37.056,
@@ -8,7 +8,7 @@
   "avg_bias": 0.001,
   "ambiguous": 0,
   "kind_mismatch": 3,
-  "errors": 0
+  "errors": 25
  },
  "trades": [
   {
