@@ -1,9 +1,9 @@
 {
- "phase": "plan",
- "steps": 5454,
- "llm_used": 2,
+ "phase": "ai_escalation",
+ "steps": 5455,
+ "llm_used": 3,
  "llm_day": "20261211",
- "last_plan_ts": 1796950068211,
+ "last_plan_ts": 1796950361803,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -65,14 +65,14 @@
   "ml_shift": 1796893845825,
   "hunt_sterile": 1796920821243,
   "ml_weak": 1795344474075,
-  "realism_mismatch": 1796942994574,
+  "realism_mismatch": 1796950361671,
   "deep_scan_fail": 1796868884136
  },
  "ml_seen_ts": 1796893807956,
  "ml_last_auc": 0.595,
  "patterns_seen_ts": "2026-12-10 20:10 UTC",
  "hunt_clean": 1,
- "last_escalation": null,
+ "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-12-10 08:18 UTC",
   "days": 90,
