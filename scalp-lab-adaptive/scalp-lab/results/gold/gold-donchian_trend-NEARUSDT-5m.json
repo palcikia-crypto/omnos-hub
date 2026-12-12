@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -10.38, "base_pf": 0.472, "neighbor_median_sharpe": -10.63, "n_neighbors": 2, "sharpe_half1": -9.59, "sharpe_half2": -11.15, "mc_p5_total": -2.8029, "folds": 47, "params": {"n": 384}, "kind": "gold", "symbol": "NEARUSDT", "tf": "5m", "strategy": "donchian_trend", "fee_mode": "taker"}

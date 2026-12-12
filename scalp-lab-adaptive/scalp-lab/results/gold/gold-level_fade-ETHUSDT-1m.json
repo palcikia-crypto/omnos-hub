@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -8.95, "base_pf": 0.957, "neighbor_median_sharpe": -9.74, "n_neighbors": 6, "sharpe_half1": -10.89, "sharpe_half2": -7.75, "mc_p5_total": -2.6268, "folds": 31, "params": {"h": 30, "n": 60, "w": 0.001}, "kind": "gold", "symbol": "ETHUSDT", "tf": "1m", "strategy": "level_fade", "fee_mode": "maker"}
